@@ -5,7 +5,7 @@ import { loungePhotos, ebaTeamPhoto } from "@/lib/lounge-photos";
 export const eventHeroPhotos = [
   { ...redRoomPhotos[0], position: "center 42%" },
   playWithStephenPhotos[7],
-  { src: "/images/events/lasting-moments.webp", alt: "Two guests smiling beside the communiTEE event backdrop", position: "center 40%", caption: "communiTEEbyeba. Shared moments." },
+  { src: "/images/events/in-the-room.webp", alt: "Guests taking part in a communiTEEbyeba group conversation", position: "center 40%", caption: "communiTEEbyeba. In conversation." },
   ...redRoomPhotos.slice(1).map(photo => ({ ...photo, position: photo.position || "center 38%" })),
 ];
 
@@ -43,12 +43,34 @@ export type EventStory = {
   date?: string;
   summary: string;
   image: string | null;
+  externalUrl?: string;
+  upcoming?: boolean;
   placeholder?: boolean;
   poster: "golf" | "culture" | "connection" | "community" | "brand" | "industry";
 };
 
 // Event artwork is independent of the shared hero slideshow. Replace image paths here anytime.
 export const eventStories: EventStory[] = [
+  {
+    id: "omodaadaa-back-to-school",
+    title: "Omodaadaa Foundation Back-to-School Outreach",
+    category: "Education / Community",
+    summary: "Omodaadaa Foundation supports children and families through community initiatives. This back-to-school outreach put school bags and supplies into the hands of pupils, helping them return to class ready to learn.",
+    image: "/images/events/omodaadaa/moment-01-optimized.webp",
+    poster: "community",
+  },
+  {
+    id: "sing-with-loud-2-0",
+    title: "Sing With Loud 2.0",
+    category: "Live Music / Culture",
+    location: "The Podium, Lekki, Lagos",
+    date: "December 22, 2026 · 7 PM",
+    image: "/images/shop/loud-december-22-2026.jpg",
+    externalUrl: "https://juniorprefect.com/luc-swl",
+    upcoming: true,
+    poster: "culture",
+    summary: "Loud Urban Choir returns for a festive evening of familiar songs and rich choral arrangements. Sing With Loud 2.0 takes place at The Podium, Lekki, Lagos.",
+  },
   {
     "id": "community-return",
     "title": "The Eniivy Experience (The CommuniTEE Is Back)",

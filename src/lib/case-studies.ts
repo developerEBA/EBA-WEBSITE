@@ -35,7 +35,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "the-eniivy-experience", title: "communiTEEbyeba", category: "MARKETING / EVENT", tags: ["Marketing", "Event"],
-    image: "/images/events/lasting-moments.webp", alt: "Guests smiling at a communiTEEbyeba event",
+    image: "/images/events/in-the-room.webp", alt: "Guests taking part in a communiTEEbyeba conversation",
     line: "Building a community through marketing and shared experiences.",
     description: "communiTEEbyeba is a culture-led community platform built around storytelling, connection and shared moments. EBA shapes its experience, communications and audience engagement.",
     approach: "The focus: marketing and events. Connect the invitation, the content and the gathering so the community can engage before, during and after each experience.",

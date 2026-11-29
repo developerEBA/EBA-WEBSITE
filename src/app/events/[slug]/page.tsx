@@ -7,6 +7,7 @@ import { FalzEventPage } from "@/components/events/falz-event-page";
 import { SipSharePage } from "@/components/events/sip-share-page";
 import { AchimotaEventPage } from "@/components/events/achimota-event-page";
 import { CommunityEventPage } from "@/components/events/community-event-page";
+import { OmodaadaaPage } from "@/components/events/omodaadaa-page";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -29,6 +30,7 @@ export default async function EventDetailPage({ params }: Props) {
   const event = eventStories.find(item => item.id === slug);
   if (!event) notFound();
   if (event.id === "swing-for-autism") return <SwingForAutismPage event={event}/>;
+  if (event.id === "omodaadaa-back-to-school") return <OmodaadaaPage event={event}/>;
   if (event.id === "falz-community-hangout") return <FalzEventPage event={event}/>;
   if (event.id === "sip-and-share") return <SipSharePage event={event}/>;
   if (event.id === "swing-for-autism-ghana") return <AchimotaEventPage event={event}/>;

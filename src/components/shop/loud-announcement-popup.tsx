@@ -29,6 +29,7 @@ export default function LoudAnnouncementPopup() {
   function dismiss() {
     dismissals.current += 1;
     try { sessionStorage.setItem(storageKey, String(dismissals.current)); } catch {}
+    window.dispatchEvent(new Event("eba-loud-poster-dismissed"));
     setOpen(false);
   }
 
