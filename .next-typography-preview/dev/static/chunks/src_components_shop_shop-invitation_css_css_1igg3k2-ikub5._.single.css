@@ -1,0 +1,59 @@
+/* [project]/src/components/shop/shop-invitation.css.css [app-client] (css) */
+.home-shop-invitation {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  margin-block: 75px;
+  display: grid;
+}
+
+.home-shop-photo {
+  background: #e8ddc7;
+  border-radius: 14px;
+  min-height: 370px;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-shop-photo > img {
+  object-fit: cover;
+}
+
+.home-shop-copy > span {
+  letter-spacing: .14em;
+  color: #52695b;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.home-shop-copy h2 {
+  font-family: var(--font-playfair),serif;
+  letter-spacing: -.04em;
+  color: #063c2d;
+  margin: 19px 0;
+  font-size: clamp(33px, 4vw, 55px);
+  font-weight: 500;
+  line-height: 1.14;
+}
+
+.home-shop-copy p {
+  color: #52695b;
+  max-width: 40ch;
+  margin-bottom: 25px;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+@media (max-width: 700px) {
+  .home-shop-invitation {
+    grid-template-columns: 1fr;
+    gap: 27px;
+    margin-block: 50px;
+  }
+
+  .home-shop-photo {
+    min-height: 300px;
+  }
+}
+
+/*# sourceMappingURL=src_components_shop_shop-invitation_css_css_1igg3k2-ikub5._.single.css.map*/

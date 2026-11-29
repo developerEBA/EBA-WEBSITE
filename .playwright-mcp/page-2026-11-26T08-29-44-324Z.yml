@@ -1,0 +1,192 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "EBA home" [ref=e3] [cursor=pointer]:
+      - /url: /#site-top
+      - text: eba.
+    - navigation "Main navigation" [ref=e4]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - button "About Us" [ref=e7] [cursor=pointer]
+      - generic [ref=e11]:
+        - link "Our Services" [ref=e12] [cursor=pointer]:
+          - /url: /services
+        - button "Browse our services" [ref=e13] [cursor=pointer]
+      - link "Event" [ref=e16] [cursor=pointer]:
+        - /url: /events
+      - link "Case Studies" [ref=e17] [cursor=pointer]:
+        - /url: /case-studies
+      - link "Stories" [ref=e18] [cursor=pointer]:
+        - /url: /stories
+      - link "Shop" [ref=e19] [cursor=pointer]:
+        - /url: /shop
+    - link "Get in Touch" [ref=e23] [cursor=pointer]:
+      - /url: /get-in-touch
+  - main [ref=e27]:
+    - generic [ref=e29]:
+      - link "Our services" [ref=e30] [cursor=pointer]:
+        - /url: /services
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]: EBA expertise / 01
+          - heading "Brand & Reputation" [level=1] [ref=e36]
+        - generic [ref=e37]:
+          - paragraph [ref=e38]: Clarity people can believe in.
+          - link "Discuss your brief" [ref=e39] [cursor=pointer]:
+            - /url: /consultation?service=brand-and-reputation
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: The work
+          - heading "Define what you stand for, how you are understood and the reputation you want to build." [level=2] [ref=e47]
+        - generic [ref=e48]:
+          - paragraph [ref=e49]: "Your brand is what people say about you when you're not in the room. Most organisations leave that to chance. At EBA, we help you take that narrative back: deciding what you want to be known for, making sure it shows up consistently, and protecting the trust you earn along the way."
+          - paragraph [ref=e50]: We help brands define who they are, what they stand for and how they are perceived, creating a strong foundation for meaningful visibility.
+          - paragraph [ref=e51]: Whether you're launching, repositioning or recovering from a difficult moment, we give your brand a clear centre and a legacy reputation that can hold up, even under pressure.
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - generic [ref=e54]: How we approach it
+          - heading [level=2] [ref=e55]:
+            - text: Clear thinking.
+            - emphasis [ref=e56]: Work that moves.
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: A strong brand begins with a clear position. We connect your purpose, your audience and your business ambitions into a consistent story that can guide every decision and communication.
+          - paragraph [ref=e59]: We start by listening to your leadership, your audiences and the market you operate in. Then we sharpen what makes you distinct, shape it into language and identity people can recognise, and build a plan for protecting your reputation as the conversation around you changes. Everything we create is designed to be used, so your team can apply it long after we've handed it over.
+          - paragraph [ref=e60]:
+            - strong [ref=e61]: What you get
+            - text: "A shared brand foundation: positioning, key messages and a practical direction for how you show up."
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: Our capabilities
+            - heading "What we can help with" [level=2] [ref=e66]
+          - paragraph [ref=e67]: Choose the support that fits your brief. We can deliver it as a focused service or connect it with the rest of your strategy.
+        - list [ref=e68]:
+          - listitem [ref=e69]:
+            - generic [ref=e70]: "01"
+            - generic [ref=e71]:
+              - heading "Brand positioning" [level=3] [ref=e72]
+              - paragraph [ref=e73]: Define your place in the market and the value that makes your brand relevant.
+          - listitem [ref=e74]:
+            - generic [ref=e75]: "02"
+            - generic [ref=e76]:
+              - heading "Messaging & identity" [level=3] [ref=e77]
+              - paragraph [ref=e78]: Create a clear voice, narrative and identity that work together across touchpoints.
+          - listitem [ref=e79]:
+            - generic [ref=e80]: "03"
+            - generic [ref=e81]:
+              - heading "Reputation strategy" [level=3] [ref=e82]
+              - paragraph [ref=e83]: Plan how your organisation builds credibility and responds when the conversation changes.
+          - listitem [ref=e84]:
+            - generic [ref=e85]: "04"
+            - generic [ref=e86]:
+              - heading "Brand architecture" [level=3] [ref=e87]
+              - paragraph [ref=e88]: Organise your brands, products and offers into a structure that is easy to understand and grow.
+          - listitem [ref=e89]:
+            - generic [ref=e90]: "05"
+            - generic [ref=e91]:
+              - heading "Leadership & personal brand" [level=3] [ref=e92]
+              - paragraph [ref=e93]: Build the public presence of your founder, executives and spokespeople so they strengthen the organisation they represent.
+          - listitem [ref=e94]:
+            - generic [ref=e95]: "06"
+            - generic [ref=e96]:
+              - heading "Crisis & issues readiness" [level=3] [ref=e97]
+              - paragraph [ref=e98]: Prepare holding statements, response protocols and spokesperson guidance before you need them.
+          - listitem [ref=e99]:
+            - generic [ref=e100]: "07"
+            - generic [ref=e101]:
+              - heading "Brand guidelines & rollout" [level=3] [ref=e102]
+              - paragraph [ref=e103]: Turn your strategy into practical tools and a launch plan your team can use from day one.
+    - generic [ref=e104]:
+      - generic [ref=e105]:
+        - generic [ref=e106]: Keep exploring
+        - heading "Connected expertise." [level=2] [ref=e107]
+      - generic [ref=e108]:
+        - link "PR & Strategic Communications" [ref=e109] [cursor=pointer]:
+          - /url: /services/pr-and-strategic-communications
+        - link "Marketing & Amplification" [ref=e113] [cursor=pointer]:
+          - /url: /services/marketing-and-amplification
+        - link "Social Media & Community" [ref=e117] [cursor=pointer]:
+          - /url: /services/social-media-and-community
+        - link "Content & Creative" [ref=e121] [cursor=pointer]:
+          - /url: /services/content-and-creative
+        - link "Experiences & Activations" [ref=e125] [cursor=pointer]:
+          - /url: /services/experiences-and-activations
+  - generic [ref=e130]:
+    - generic [ref=e131]:
+      - generic [ref=e132]: STAY AHEAD OF THE CONVERSATION
+      - heading "Your next chapter deserves to be seen." [level=2] [ref=e133]: Your next chapterdeserves to be seen.
+      - paragraph [ref=e134]: Tell us what you’re building, or join our newsletter for ideas on brands, communications and experiences.
+      - link "Start a Conversation" [ref=e135] [cursor=pointer]:
+        - /url: mailto:admin@enibrand.com
+    - generic [ref=e139]:
+      - heading "Keep the ideas coming." [level=3] [ref=e140]
+      - paragraph [ref=e141]: Practical thinking from EBA, delivered to your inbox.
+      - generic [ref=e142]:
+        - generic [ref=e143]: FIRST NAME
+        - textbox "FIRST NAME" [ref=e144]:
+          - /placeholder: Your first name
+        - generic [ref=e145]: Email address
+        - textbox "Email address" [ref=e146]:
+          - /placeholder: Your email address
+        - button "Join The Newsletter" [ref=e147] [cursor=pointer]
+  - contentinfo [ref=e151]:
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - link "EBA home" [ref=e155] [cursor=pointer]:
+            - /url: /#site-top
+            - text: eba.
+          - paragraph [ref=e156]: Brand architecture, strategic communications and experiences that make your story matter.
+          - generic [ref=e157]: VISIBILITY. CREDIBILITY. IMPACT.
+          - link "Get to know EBA" [ref=e158] [cursor=pointer]:
+            - /url: /about/our-story
+        - navigation "Explore EBA" [ref=e162]:
+          - heading "Explore EBA" [level=3] [ref=e163]
+          - link "Meet the Founder" [ref=e164] [cursor=pointer]:
+            - /url: /about/meet-the-founder
+          - link "Our Work" [ref=e165] [cursor=pointer]:
+            - /url: /case-studies
+          - link "Events" [ref=e166] [cursor=pointer]:
+            - /url: /events
+          - link "FAQs" [ref=e167] [cursor=pointer]:
+            - /url: /about/faqs
+          - link "Stories" [ref=e168] [cursor=pointer]:
+            - /url: /stories
+          - link "EBA Shop" [ref=e169] [cursor=pointer]:
+            - /url: /shop
+          - link "Careers" [ref=e170] [cursor=pointer]:
+            - /url: mailto:admin@enibrand.com?subject=Careers%20at%20EBA
+        - navigation "Our expertise" [ref=e171]:
+          - heading "Our Expertise" [level=3] [ref=e172]
+          - link "Brand Strategy & Positioning" [ref=e173] [cursor=pointer]:
+            - /url: /services/brand-and-reputation
+          - link "PR & Communications" [ref=e174] [cursor=pointer]:
+            - /url: /services/pr-and-strategic-communications
+          - link "Content & Creative" [ref=e175] [cursor=pointer]:
+            - /url: /services/content-and-creative
+          - link "Events & Production" [ref=e176] [cursor=pointer]:
+            - /url: /services/experiences-and-activations
+          - link "Websites & Digital Experiences" [ref=e177] [cursor=pointer]:
+            - /url: /services
+          - link "B2B Solutions" [ref=e178] [cursor=pointer]:
+            - /url: /services/b2b
+        - generic [ref=e179]:
+          - heading "Get in Touch" [level=3] [ref=e180]
+          - link "info@enibrand.com" [ref=e181] [cursor=pointer]:
+            - /url: mailto:info@enibrand.com
+          - paragraph [ref=e186]:
+            - generic [ref=e190]: Lagos, Nigeria
+          - paragraph [ref=e191]:
+            - generic [ref=e195]: Monday – Friday9:00am – 6:00pm WAT
+      - generic [ref=e196]:
+        - generic [ref=e197]: © 2026 Eni Brand Architect. All rights reserved.
+        - generic [ref=e198]: Strategy. Story. Lasting impact.
+        - link "Back to top" [ref=e199] [cursor=pointer]:
+          - /url: "#site-top"
+  - button "Open Next.js Dev Tools" [ref=e207] [cursor=pointer]:
+    - generic [ref=e210]:
+      - text: Compiling
+      - generic [ref=e211]:
+        - generic [ref=e212]: .
+        - generic [ref=e213]: .
+        - generic [ref=e214]: .

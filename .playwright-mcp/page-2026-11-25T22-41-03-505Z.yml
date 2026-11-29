@@ -1,0 +1,171 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - link "EBA home" [ref=f3e3] [cursor=pointer]:
+      - /url: /#site-top
+      - text: eba.
+    - link "Shop" [ref=f3e4] [cursor=pointer]:
+      - /url: /shop
+    - button "Open menu" [ref=f3e8] [cursor=pointer]
+  - main [ref=f3e10]:
+    - generic [ref=f3e12]:
+      - link "Our services" [ref=f3e13] [cursor=pointer]:
+        - /url: /services
+      - generic [ref=f3e16]:
+        - generic [ref=f3e17]:
+          - generic [ref=f3e18]: EBA expertise / 01
+          - heading "Brand & Reputation" [level=1] [ref=f3e19]
+        - generic [ref=f3e20]:
+          - paragraph [ref=f3e21]: Clarity people can believe in.
+          - link "Discuss your brief" [ref=f3e22] [cursor=pointer]:
+            - /url: /consultation?service=brand-and-reputation
+    - generic [ref=f3e26]:
+      - generic [ref=f3e27]:
+        - generic [ref=f3e28]:
+          - generic [ref=f3e29]: The work
+          - heading "Define what you stand for, how you are understood and the reputation you want to build." [level=2] [ref=f3e30]
+        - generic [ref=f3e31]:
+          - paragraph [ref=f3e32]: "Your brand is what people say about you when you're not in the room. Most organisations leave that to chance. At EBA, we help you take that narrative back: deciding what you want to be known for, making sure it shows up consistently, and protecting the trust you earn along the way."
+          - paragraph [ref=f3e33]: We help brands define who they are, what they stand for and how they are perceived, creating a strong foundation for meaningful visibility.
+          - paragraph [ref=f3e34]: Whether you're launching, repositioning or recovering from a difficult moment, we give your brand a clear centre and a legacy reputation that can hold up, even under pressure.
+      - generic [ref=f3e35]:
+        - generic [ref=f3e36]:
+          - generic [ref=f3e37]: How we approach it
+          - heading [level=2] [ref=f3e38]:
+            - text: Clear thinking.
+            - emphasis [ref=f3e39]: Work that moves.
+        - generic [ref=f3e40]:
+          - paragraph [ref=f3e41]: A strong brand begins with a clear position. We connect your purpose, your audience and your business ambitions into a consistent story that can guide every decision and communication.
+          - paragraph [ref=f3e42]: We start by listening to your leadership, your audiences and the market you operate in. Then we sharpen what makes you distinct, shape it into language and identity people can recognise, and build a plan for protecting your reputation as the conversation around you changes. Everything we create is designed to be used, so your team can apply it long after we've handed it over.
+          - paragraph [ref=f3e43]:
+            - strong [ref=f3e44]: What you get
+            - text: "A shared brand foundation: positioning, key messages and a practical direction for how you show up."
+      - generic [ref=f3e45]:
+        - generic [ref=f3e46]:
+          - generic [ref=f3e47]:
+            - generic [ref=f3e48]: Our capabilities
+            - heading "What we can help with" [level=2] [ref=f3e49]
+          - paragraph [ref=f3e50]: Choose the support that fits your brief. We can deliver it as a focused service or connect it with the rest of your strategy.
+        - list [ref=f3e51]:
+          - listitem [ref=f3e52]:
+            - generic [ref=f3e53]: "01"
+            - generic [ref=f3e54]:
+              - heading "Brand positioning" [level=3] [ref=f3e55]
+              - paragraph [ref=f3e56]: Define your place in the market and the value that makes your brand relevant.
+          - listitem [ref=f3e57]:
+            - generic [ref=f3e58]: "02"
+            - generic [ref=f3e59]:
+              - heading "Messaging & identity" [level=3] [ref=f3e60]
+              - paragraph [ref=f3e61]: Create a clear voice, narrative and identity that work together across touchpoints.
+          - listitem [ref=f3e62]:
+            - generic [ref=f3e63]: "03"
+            - generic [ref=f3e64]:
+              - heading "Reputation strategy" [level=3] [ref=f3e65]
+              - paragraph [ref=f3e66]: Plan how your organisation builds credibility and responds when the conversation changes.
+          - listitem [ref=f3e67]:
+            - generic [ref=f3e68]: "04"
+            - generic [ref=f3e69]:
+              - heading "Brand architecture" [level=3] [ref=f3e70]
+              - paragraph [ref=f3e71]: Organise your brands, products and offers into a structure that is easy to understand and grow.
+          - listitem [ref=f3e72]:
+            - generic [ref=f3e73]: "05"
+            - generic [ref=f3e74]:
+              - heading "Leadership & personal brand" [level=3] [ref=f3e75]
+              - paragraph [ref=f3e76]: Build the public presence of your founder, executives and spokespeople so they strengthen the organisation they represent.
+          - listitem [ref=f3e77]:
+            - generic [ref=f3e78]: "06"
+            - generic [ref=f3e79]:
+              - heading "Crisis & issues readiness" [level=3] [ref=f3e80]
+              - paragraph [ref=f3e81]: Prepare holding statements, response protocols and spokesperson guidance before you need them.
+          - listitem [ref=f3e82]:
+            - generic [ref=f3e83]: "07"
+            - generic [ref=f3e84]:
+              - heading "Brand guidelines & rollout" [level=3] [ref=f3e85]
+              - paragraph [ref=f3e86]: Turn your strategy into practical tools and a launch plan your team can use from day one.
+    - generic [ref=f3e87]:
+      - generic [ref=f3e88]:
+        - generic [ref=f3e89]: Keep exploring
+        - heading "Connected expertise." [level=2] [ref=f3e90]
+      - generic [ref=f3e91]:
+        - link "PR & Strategic Communications" [ref=f3e92] [cursor=pointer]:
+          - /url: /services/pr-and-strategic-communications
+        - link "Marketing & Amplification" [ref=f3e96] [cursor=pointer]:
+          - /url: /services/marketing-and-amplification
+        - link "Social Media & Community" [ref=f3e100] [cursor=pointer]:
+          - /url: /services/social-media-and-community
+        - link "Content & Creative" [ref=f3e104] [cursor=pointer]:
+          - /url: /services/content-and-creative
+        - link "Experiences & Activations" [ref=f3e108] [cursor=pointer]:
+          - /url: /services/experiences-and-activations
+  - generic [ref=f3e113]:
+    - generic [ref=f3e114]:
+      - generic [ref=f3e115]: STAY AHEAD OF THE CONVERSATION
+      - heading "Your next chapter deserves to be seen." [level=2] [ref=f3e116]: Your next chapterdeserves to be seen.
+      - paragraph [ref=f3e117]: Tell us what you’re building, or join our newsletter for ideas on brands, communications and experiences.
+      - link "Start a Conversation" [ref=f3e118] [cursor=pointer]:
+        - /url: mailto:admin@enibrand.com
+    - generic [ref=f3e122]:
+      - heading "Keep the ideas coming." [level=3] [ref=f3e123]
+      - paragraph [ref=f3e124]: Practical thinking from EBA, delivered to your inbox.
+      - generic [ref=f3e125]:
+        - generic [ref=f3e126]: FIRST NAME
+        - textbox "FIRST NAME" [ref=f3e127]:
+          - /placeholder: Your first name
+        - generic [ref=f3e128]: Email address
+        - textbox "Email address" [ref=f3e129]:
+          - /placeholder: Your email address
+        - button "Join The Newsletter" [ref=f3e130] [cursor=pointer]
+  - contentinfo [ref=f3e134]:
+    - generic [ref=f3e135]:
+      - generic [ref=f3e136]:
+        - generic [ref=f3e137]:
+          - link "EBA home" [ref=f3e138] [cursor=pointer]:
+            - /url: /#site-top
+            - text: eba.
+          - paragraph [ref=f3e139]: Brand architecture, strategic communications and experiences that make your story matter.
+          - generic [ref=f3e140]: VISIBILITY. CREDIBILITY. IMPACT.
+          - link "Get to know EBA" [ref=f3e141] [cursor=pointer]:
+            - /url: /about/our-story
+        - navigation "Explore EBA" [ref=f3e145]:
+          - heading "Explore EBA" [level=3] [ref=f3e146]
+          - link "Meet the Founder" [ref=f3e147] [cursor=pointer]:
+            - /url: /about/meet-the-founder
+          - link "Our Work" [ref=f3e148] [cursor=pointer]:
+            - /url: /case-studies
+          - link "Events" [ref=f3e149] [cursor=pointer]:
+            - /url: /events
+          - link "FAQs" [ref=f3e150] [cursor=pointer]:
+            - /url: /about/faqs
+          - link "Stories" [ref=f3e151] [cursor=pointer]:
+            - /url: /stories
+          - link "EBA Shop" [ref=f3e152] [cursor=pointer]:
+            - /url: /shop
+          - link "Careers" [ref=f3e153] [cursor=pointer]:
+            - /url: mailto:admin@enibrand.com?subject=Careers%20at%20EBA
+        - navigation "Our expertise" [ref=f3e154]:
+          - heading "Our Expertise" [level=3] [ref=f3e155]
+          - link "Brand Strategy & Positioning" [ref=f3e156] [cursor=pointer]:
+            - /url: /services/brand-and-reputation
+          - link "PR & Communications" [ref=f3e157] [cursor=pointer]:
+            - /url: /services/pr-and-strategic-communications
+          - link "Content & Creative" [ref=f3e158] [cursor=pointer]:
+            - /url: /services/content-and-creative
+          - link "Events & Production" [ref=f3e159] [cursor=pointer]:
+            - /url: /services/experiences-and-activations
+          - link "Websites & Digital Experiences" [ref=f3e160] [cursor=pointer]:
+            - /url: /services
+          - link "B2B Solutions" [ref=f3e161] [cursor=pointer]:
+            - /url: /services/b2b
+        - generic [ref=f3e162]:
+          - heading "Get in Touch" [level=3] [ref=f3e163]
+          - link "info@enibrand.com" [ref=f3e164] [cursor=pointer]:
+            - /url: mailto:info@enibrand.com
+          - paragraph [ref=f3e169]:
+            - generic [ref=f3e173]: Lagos, Nigeria
+          - paragraph [ref=f3e174]:
+            - generic [ref=f3e178]: Monday – Friday9:00am – 6:00pm WAT
+      - generic [ref=f3e179]:
+        - generic [ref=f3e180]: © 2026 Eni Brand Architect. All rights reserved.
+        - generic [ref=f3e181]: Strategy. Story. Lasting impact.
+        - link "Back to top" [ref=f3e182] [cursor=pointer]:
+          - /url: "#site-top"
+  - button "Open Next.js Dev Tools" [ref=f3e190] [cursor=pointer]

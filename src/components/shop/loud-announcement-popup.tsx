@@ -1,0 +1,57 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { Dialog } from "radix-ui";
+import { X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import "./loud-announcement-popup.css";
+
+const storageKey = "eba-loud-announcement-dismissals";
+const maxDismissals = 2;
+
+export default function LoudAnnouncementPopup() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const dismissals = useRef(0);
+  const excluded = /^\/(shop|editorial)(\/|$)/.test(pathname);
+
+  useEffect(() => {
+    if (excluded || open) return;
+    try {
+      const saved = Number(sessionStorage.getItem(storageKey));
+      if (Number.isFinite(saved)) dismissals.current = Math.max(dismissals.current, saved);
+    } catch { /* Keep the count in memory if storage is unavailable. */ }
+    if (dismissals.current >= maxDismissals) return;
+    const timer = window.setTimeout(() => setOpen(true), 8000);
+    return () => window.clearTimeout(timer);
+  }, [excluded, open]);
+
+  function dismiss() {
+    dismissals.current += 1;
+    try { sessionStorage.setItem(storageKey, String(dismissals.current)); } catch {}
+    setOpen(false);
+  }
+
+  return (
+    <Dialog.Root modal={false} open={open && !excluded} onOpenChange={(nextOpen) => { if (!nextOpen && open) dismiss(); }}>
+      <Dialog.Portal>
+        <Dialog.Content className="loud-announcement-popup" aria-describedby="loud-announcement-description">
+          <Dialog.Title className="sr-only">Sing with Loud 2.0</Dialog.Title>
+          <Dialog.Description id="loud-announcement-description" className="sr-only">
+            Sing with Loud 2.0 this December 2026.
+          </Dialog.Description>
+          <Dialog.Close className="loud-announcement-close" aria-label="Close announcement popup">
+            <span>Close</span><X size={17} aria-hidden="true" />
+          </Dialog.Close>
+          <img
+            className="loud-announcement-image"
+            src="/images/shop/loud-december-2026.png"
+            alt="Sing with Loud 2.0 — This December 2026"
+            width={932}
+            height={1024}
+          />
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
+  );
+}

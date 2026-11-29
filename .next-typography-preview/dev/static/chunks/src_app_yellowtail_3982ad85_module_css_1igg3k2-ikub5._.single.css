@@ -1,0 +1,27 @@
+/* [project]/src/app/yellowtail_3982ad85.module.css [app-client] (css) */
+@font-face {
+  font-family: yellowtail;
+  src: url("../media/yellowtail-s.p.34-xvacptig-x.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: yellowtail Fallback;
+  src: local(Arial);
+  ascent-override: 131.24%;
+  descent-override: 40.69%;
+  line-gap-override: 12.13%;
+  size-adjust: 74.04%;
+}
+
+.yellowtail_3982ad85-module__K8jRkW__className {
+  font-family: yellowtail, yellowtail Fallback;
+  font-weight: 400;
+}
+
+.yellowtail_3982ad85-module__K8jRkW__variable {
+  --font-yellowtail: "yellowtail", "yellowtail Fallback";
+}
+
+/*# sourceMappingURL=src_app_yellowtail_3982ad85_module_css_1igg3k2-ikub5._.single.css.map*/

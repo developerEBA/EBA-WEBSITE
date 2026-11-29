@@ -1,5 +1,35 @@
 [
   {
+    "id": 12010,
+    "slug": "loud-urban-choir-sing-with-loud-2-0-vanguard",
+    "title": "Loud Urban Choir Set to Hold Sing With Loud 2.0",
+    "date": "2026-11-24",
+    "category": "Press release",
+    "excerpt": "Loud Urban Choir’s December concert returns for an evening of familiar songs, fresh choral arrangements and festive memories. Sing With Loud 2.0 takes place December 22, 2026, at The Podium, Lekki, Lagos.",
+    "image": "/images/stories/choir-guilty-as-charged.webp",
+    "imageAlt": "Loud Urban Choir performing live on stage",
+    "imageFit": "cover",
+    "imagePosition": "50% 35%",
+    "readingMinutes": 2,
+    "sourceUrl": "https://www.vanguardngr.com/2026/11/loud-urban-choir-set-to-hold-sing-with-loud-2-0/",
+    "publication": "Vanguard",
+    "originalAuthor": "Ayo Onikoyi",
+    "mediaCoverage": true,
+    "client": "Loud Urban Choir",
+    "country": "Nigeria",
+    "organisation": "Loud Urban Choir",
+    "blocks": [
+      { "type": "p", "segments": [{ "type": "text", "text": "Loud Urban Choir is bringing its December concert back for a second edition. Sing With Loud 2.0 is set for December 22, 2026, at The Podium, Lekki, Lagos." }] },
+      { "type": "h2", "segments": [{ "type": "text", "text": "Familiar songs, a new choral sound." }] },
+      { "type": "p", "segments": [{ "type": "text", "text": "The concert invites audiences to revisit songs connected to personal memories and the festive season, reimagined through the choir’s layered vocal arrangements across Afrobeats, soul, gospel and more." }] },
+      { "type": "p", "segments": [{ "type": "text", "text": "Vanguard reports that the group wants the evening to be a shared experience: a chance to sing along, reminisce and hear familiar music in a new way." }] },
+      { "type": "h2", "segments": [{ "type": "text", "text": "Event details." }] },
+      { "type": "p", "segments": [{ "type": "strong", "text": "Date: " }, { "type": "text", "text": "December 22, 2026" }] },
+      { "type": "p", "segments": [{ "type": "strong", "text": "Venue: " }, { "type": "text", "text": "The Podium, Lekki, Lagos" }] }
+    ],
+    "ebaRole": "Media relations"
+  },
+  {
     "id": 11001,
     "slug": "bovi-guilty-as-charged-audience-experience-guardian",
     "title": "Bovi’s ‘Guilty as Charged’ Introduces a Different Experience for Comedy Audiences",

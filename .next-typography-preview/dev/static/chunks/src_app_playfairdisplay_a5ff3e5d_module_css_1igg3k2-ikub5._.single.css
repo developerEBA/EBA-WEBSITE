@@ -1,0 +1,40 @@
+/* [project]/src/app/playfairdisplay_a5ff3e5d.module.css [app-client] (css) */
+@font-face {
+  font-family: playfairDisplay;
+  src: url("../media/playfair_display_regular-s.p.0d8wyzh07ggy-.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: playfairDisplay;
+  src: url("../media/playfair_display_medium-s.p.2r2t0h_5ot_lt.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: playfairDisplay;
+  src: url("../media/playfair_display_semibold-s.p.3c_q8s6do66oi.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: playfairDisplay Fallback;
+  src: local(Arial);
+  ascent-override: 106.51%;
+  descent-override: 24.71%;
+  line-gap-override: 0.0%;
+  size-adjust: 101.58%;
+}
+
+.playfairdisplay_a5ff3e5d-module__TnYKxG__className {
+  font-family: playfairDisplay, playfairDisplay Fallback;
+}
+
+.playfairdisplay_a5ff3e5d-module__TnYKxG__variable {
+  --font-playfair: "playfairDisplay", "playfairDisplay Fallback";
+}
+
+/*# sourceMappingURL=src_app_playfairdisplay_a5ff3e5d_module_css_1igg3k2-ikub5._.single.css.map*/

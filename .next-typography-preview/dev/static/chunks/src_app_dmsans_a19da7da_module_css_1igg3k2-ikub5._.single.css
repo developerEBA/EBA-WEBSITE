@@ -1,0 +1,26 @@
+/* [project]/src/app/dmsans_a19da7da.module.css [app-client] (css) */
+@font-face {
+  font-family: dmSans;
+  src: url("../media/dm_sans_variable-s.p.0tm8u-h63rec8.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 1000;
+}
+
+@font-face {
+  font-family: dmSans Fallback;
+  src: local(Arial);
+  ascent-override: 94.36%;
+  descent-override: 29.49%;
+  line-gap-override: 0.0%;
+  size-adjust: 105.13%;
+}
+
+.dmsans_a19da7da-module__6RS93W__className {
+  font-family: dmSans, dmSans Fallback;
+}
+
+.dmsans_a19da7da-module__6RS93W__variable {
+  --font-dm-sans: "dmSans", "dmSans Fallback";
+}
+
+/*# sourceMappingURL=src_app_dmsans_a19da7da_module_css_1igg3k2-ikub5._.single.css.map*/

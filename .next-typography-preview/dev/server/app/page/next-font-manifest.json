@@ -1,0 +1,14 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/src/app/page": [
+      "static/media/dm_sans_variable-s.p.0tm8u-h63rec8.woff2",
+      "static/media/playfair_display_regular-s.p.0d8wyzh07ggy-.ttf",
+      "static/media/playfair_display_medium-s.p.2r2t0h_5ot_lt.ttf",
+      "static/media/playfair_display_semibold-s.p.3c_q8s6do66oi.ttf",
+      "static/media/yellowtail-s.p.34-xvacptig-x.ttf"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

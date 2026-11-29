@@ -1,0 +1,73 @@
+/* [project]/src/components/shop/merch-popup.css.css [app-client] (css) */
+.merch-popup-overlay {
+  z-index: 300;
+  background: none;
+  position: fixed;
+  inset: 0;
+}
+
+.merch-popup {
+  right: 24px;
+  bottom: max(24px,env(safe-area-inset-bottom));
+  z-index: 330;
+  width: min(280px, 100vw - 48px, 150dvh - 72px);
+  box-shadow: none;
+  background: none;
+  border-radius: 12px;
+  outline: none;
+  position: fixed;
+}
+
+.merch-popup-art {
+  border-radius: 12px;
+  display: block;
+  overflow: hidden;
+}
+
+.merch-popup-art img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.merch-popup-close {
+  z-index: 1;
+  color: #222;
+  font: inherit;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #0002;
+  border-radius: 999px;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 12px;
+  font-size: 13px;
+  display: flex;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  box-shadow: 0 2px 12px #0003;
+}
+
+.merch-popup a:focus-visible, .merch-popup button:focus-visible {
+  outline-offset: 3px;
+  outline: 3px solid #fde342;
+}
+
+@media (max-width: 520px) {
+  .merch-popup {
+    right: 12px;
+    bottom: max(12px,env(safe-area-inset-bottom));
+    width: min(220px, 100vw - 24px, 150dvh - 36px);
+  }
+
+  .merch-popup-close {
+    min-width: 36px;
+    min-height: 36px;
+    padding: 6px 9px;
+    top: 6px;
+    right: 6px;
+  }
+}
+
+/*# sourceMappingURL=src_components_shop_merch-popup_css_css_1igg3k2-ikub5._.single.css.map*/

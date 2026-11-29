@@ -1,29 +1,14 @@
 import type { Metadata } from "next";
-import { DM_Sans, Playfair_Display, Yellowtail } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import "./ui-foundation.css";
 import Footer from "@/components/footer";
 import SiteHeader from "@/components/site-header";
 import MerchPopup from "@/components/shop/merch-popup";
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  variable: "--font-dm-sans",
-  display: "swap",
-});
-
-const playfairDisplay = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-playfair",
-  display: "swap",
-});
-
-const yellowtail = Yellowtail({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-yellowtail",
-  display: "swap",
-});
-
+import LoudAnnouncementPopup from "@/components/shop/loud-announcement-popup";
+const dmSans = localFont({ src: "../../public/fonts/dm-sans-variable.woff2", variable: "--font-dm-sans", display: "swap", weight: "100 1000" });
+const playfairDisplay = localFont({ src: [{ path: "../../public/fonts/playfair-display-regular.ttf", weight: "400" }, { path: "../../public/fonts/playfair-display-medium.ttf", weight: "500" }, { path: "../../public/fonts/playfair-display-semibold.ttf", weight: "600" }], variable: "--font-playfair", display: "swap" });
+const yellowtail = localFont({ src: "../../public/fonts/yellowtail.ttf", variable: "--font-yellowtail", display: "swap", weight: "400" });
 export const metadata: Metadata = {
   title: "Eni Brand Architect | EBA",
   description: "Strategic communications and brand architecture.",
@@ -36,7 +21,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={`h-full antialiased ${dmSans.variable} ${playfairDisplay.variable} ${yellowtail.variable}`}
     >
-      <body id="site-top" className="min-h-full flex flex-col"><SiteHeader />{children}<Footer /><MerchPopup /></body>
+      <body id="site-top" className="min-h-full flex flex-col"><SiteHeader />{children}<Footer /><MerchPopup /><LoudAnnouncementPopup /></body>
     </html>
   );
 }

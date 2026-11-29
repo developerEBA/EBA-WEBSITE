@@ -1,0 +1,101 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "EBA home" [ref=e3] [cursor=pointer]:
+      - /url: /#site-top
+      - text: eba.
+    - navigation "Main navigation" [ref=e4]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - button "About Us" [ref=e7] [cursor=pointer]
+      - generic [ref=e11]:
+        - link "Our Services" [ref=e12] [cursor=pointer]:
+          - /url: /services
+        - button "Browse our services" [ref=e13] [cursor=pointer]
+      - link "Event" [ref=e16] [cursor=pointer]:
+        - /url: /events
+      - link "Case Studies" [ref=e17] [cursor=pointer]:
+        - /url: /case-studies
+      - link "Stories" [ref=e18] [cursor=pointer]:
+        - /url: /stories
+      - link "Shop" [ref=e19] [cursor=pointer]:
+        - /url: /shop
+    - link "Get in Touch" [ref=e23] [cursor=pointer]:
+      - /url: /get-in-touch
+  - main "Loading page" [ref=e27]:
+    - status [ref=e28]:
+      - generic [aria-hidden] [ref=e29]: eba.
+      - paragraph [ref=e30]: Opening your next chapter…
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]: STAY AHEAD OF THE CONVERSATION
+      - heading "Your next chapter deserves to be seen." [level=2] [ref=e35]: Your next chapterdeserves to be seen.
+      - paragraph [ref=e36]: Tell us what you’re building, or join our newsletter for ideas on brands, communications and experiences.
+      - link "Start a Conversation" [ref=e37] [cursor=pointer]:
+        - /url: mailto:admin@enibrand.com
+    - generic [ref=e41]:
+      - heading "Keep the ideas coming." [level=3] [ref=e42]
+      - paragraph [ref=e43]: Practical thinking from EBA, delivered to your inbox.
+      - generic [ref=e44]:
+        - generic [ref=e45]: FIRST NAME
+        - textbox "FIRST NAME" [ref=e46]:
+          - /placeholder: Your first name
+        - generic [ref=e47]: Email address
+        - textbox "Email address" [ref=e48]:
+          - /placeholder: Your email address
+        - button "Join The Newsletter" [ref=e49] [cursor=pointer]
+  - contentinfo [ref=e53]:
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - link "EBA home" [ref=e57] [cursor=pointer]:
+            - /url: /#site-top
+            - text: eba.
+          - paragraph [ref=e58]: Brand architecture, strategic communications and experiences that make your story matter.
+          - generic [ref=e59]: VISIBILITY. CREDIBILITY. IMPACT.
+          - link "Get to know EBA" [ref=e60] [cursor=pointer]:
+            - /url: /about/our-story
+        - navigation "Explore EBA" [ref=e64]:
+          - heading "Explore EBA" [level=3] [ref=e65]
+          - link "Meet the Founder" [ref=e66] [cursor=pointer]:
+            - /url: /about/meet-the-founder
+          - link "Our Work" [ref=e67] [cursor=pointer]:
+            - /url: /case-studies
+          - link "Events" [ref=e68] [cursor=pointer]:
+            - /url: /events
+          - link "FAQs" [ref=e69] [cursor=pointer]:
+            - /url: /about/faqs
+          - link "Stories" [ref=e70] [cursor=pointer]:
+            - /url: /stories
+          - link "EBA Shop" [ref=e71] [cursor=pointer]:
+            - /url: /shop
+          - link "Careers" [ref=e72] [cursor=pointer]:
+            - /url: mailto:admin@enibrand.com?subject=Careers%20at%20EBA
+        - navigation "Our expertise" [ref=e73]:
+          - heading "Our Expertise" [level=3] [ref=e74]
+          - link "Brand Strategy & Positioning" [ref=e75] [cursor=pointer]:
+            - /url: /services/brand-and-reputation
+          - link "PR & Communications" [ref=e76] [cursor=pointer]:
+            - /url: /services/pr-and-strategic-communications
+          - link "Content & Creative" [ref=e77] [cursor=pointer]:
+            - /url: /services/content-and-creative
+          - link "Events & Production" [ref=e78] [cursor=pointer]:
+            - /url: /services/experiences-and-activations
+          - link "Websites & Digital Experiences" [ref=e79] [cursor=pointer]:
+            - /url: /services
+          - link "B2B Solutions" [ref=e80] [cursor=pointer]:
+            - /url: /services/b2b
+        - generic [ref=e81]:
+          - heading "Get in Touch" [level=3] [ref=e82]
+          - link "info@enibrand.com" [ref=e83] [cursor=pointer]:
+            - /url: mailto:info@enibrand.com
+          - paragraph [ref=e88]:
+            - generic [ref=e92]: Lagos, Nigeria
+          - paragraph [ref=e93]:
+            - generic [ref=e97]: Monday – Friday9:00am – 6:00pm WAT
+          - generic [ref=e98]: Rooted in Africa.Built for a wider conversation.
+      - generic [ref=e99]:
+        - generic [ref=e100]: © 2026 Eni Brand Architect. All rights reserved.
+        - generic [ref=e101]: Strategy. Story. Lasting impact.
+        - link "Back to top" [ref=e102] [cursor=pointer]:
+          - /url: "#site-top"
+  - button "Open Next.js Dev Tools" [ref=e110] [cursor=pointer]

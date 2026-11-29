@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     "/*": ["./.eba-private/**/*", "./.env*"],
   },
   experimental: {
+    agentUpgrade: "security",
     // Avoid restoring a damaged persistent compiler cache during local development.
     turbopackFileSystemCacheForDev: false,
   },

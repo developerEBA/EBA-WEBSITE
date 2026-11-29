@@ -1,0 +1,409 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "EBA home" [ref=e3] [cursor=pointer]:
+      - /url: /#site-top
+      - text: eba.
+    - navigation "Main navigation" [ref=e4]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - button "About Us" [ref=e7] [cursor=pointer]
+      - generic [ref=e11]:
+        - link "Our Services" [ref=e12] [cursor=pointer]:
+          - /url: /services
+        - button "Browse our services" [ref=e13] [cursor=pointer]
+      - link "Event" [ref=e16] [cursor=pointer]:
+        - /url: /events
+      - link "Case Studies" [ref=e17] [cursor=pointer]:
+        - /url: /case-studies
+      - link "Stories" [ref=e18] [cursor=pointer]:
+        - /url: /stories
+      - link "Shop" [ref=e19] [cursor=pointer]:
+        - /url: /shop
+    - link "Get in Touch" [ref=e23] [cursor=pointer]:
+      - /url: /get-in-touch
+  - main [ref=e27]:
+    - generic [ref=e28]:
+      - generic "EBA brand film" [ref=e29]
+      - button "Play background video" [ref=e30] [cursor=pointer]
+      - generic [ref=e34]:
+        - heading "Great Brands Don’t Just Exist. They make impact. They shape the future. They move the world." [level=1] [ref=e35]:
+          - text: Great BrandsDon’t Just Exist.
+          - generic [ref=e36]:
+            - generic [aria-hidden] [ref=e37]: They make Impact !!!|
+            - generic [ref=e38]: They make impact. They shape the future. They move the world.
+        - paragraph [ref=e39]: We turn ambitious ideas into compelling stories, meaningful connections, and unforgettable brand experiences. Through strategic PR, communications, and marketing, we help brands stand out, build influence, and stay relevant.
+        - generic [ref=e40]:
+          - link "Book a Consultation" [ref=e41] [cursor=pointer]:
+            - /url: /consultation
+          - link "Explore Our Work" [ref=e45] [cursor=pointer]:
+            - /url: /case-studies
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - strong [aria-hidden] [ref=e48]: 0+
+            - generic [ref=e49]: 50+
+            - generic [ref=e50]: Successful Projects
+          - generic [ref=e51]:
+            - strong [aria-hidden] [ref=e52]: 0+
+            - generic [ref=e53]: 10+
+            - generic [ref=e54]: Industries Served
+          - generic [ref=e55]:
+            - strong [aria-hidden] [ref=e56]: 0+
+            - generic [ref=e57]: 10+
+            - generic [ref=e58]: Years in Africa and beyond
+          - generic [ref=e59]:
+            - strong [aria-hidden] [ref=e60]: 0+
+            - generic [ref=e61]: 5+
+            - generic [ref=e62]: Global Brand Markets
+      - generic [ref=e63]: VisibilityCredibilityImpact
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]: About EBA
+        - heading "Visibility. Influence. Ecosystem Building." [level=2] [ref=e69]: Visibility. Influence.Ecosystem Building.
+        - paragraph [ref=e70]: Visibility opens doors. Influence shapes possibilities.
+        - paragraph [ref=e71]: At EBA, we believe great brands deserve more than just attention. Through strategic PR, compelling storytelling, creative marketing, and meaningful experiences, we help them build credibility, connect with the right audiences, strengthen their influence, and turn visibility into lasting impact and measurable growth.
+        - link "Learn More About EBA" [ref=e72] [cursor=pointer]:
+          - /url: /about/our-story
+      - figure "THE EBA STORY People. Purpose. Possibilities." [ref=e77]:
+        - generic "EBA anniversary film" [ref=e79]: Your browser does not support video playback.
+        - generic [ref=e80]:
+          - generic [ref=e81]: THE EBA STORY
+          - generic [ref=e83]: People. Purpose. Possibilities.
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]: What we do
+        - heading "One partner. Six ways forward." [level=2] [ref=e88]
+        - paragraph [ref=e89]: Connected expertise. A clear direction for your brand.
+      - generic [ref=e90]:
+        - link "01 Brand & Reputation" [ref=e92] [cursor=pointer]:
+          - /url: /services/brand-and-reputation
+          - generic [ref=e93]: "01"
+          - heading "Brand & Reputation" [level=3] [ref=e94]
+        - link "02 PR & Strategic Communications" [ref=e99] [cursor=pointer]:
+          - /url: /services/pr-and-strategic-communications
+          - generic [ref=e100]: "02"
+          - heading "PR & Strategic Communications" [level=3] [ref=e101]
+        - link "03 Marketing & Amplification" [ref=e106] [cursor=pointer]:
+          - /url: /services/marketing-and-amplification
+          - generic [ref=e107]: "03"
+          - heading "Marketing & Amplification" [level=3] [ref=e108]
+        - link "04 Experiences & Activations" [ref=e113] [cursor=pointer]:
+          - /url: /services/experiences-and-activations
+          - generic [ref=e114]: "04"
+          - heading "Experiences & Activations" [level=3] [ref=e115]
+        - link "05 Research & Insights" [ref=e120] [cursor=pointer]:
+          - /url: /services/research-and-insights
+          - generic [ref=e121]: "05"
+          - heading "Research & Insights" [level=3] [ref=e122]
+        - link "06 Content & Creative" [ref=e127] [cursor=pointer]:
+          - /url: /services/content-and-creative
+          - generic [ref=e128]: "06"
+          - heading "Content & Creative" [level=3] [ref=e129]
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - heading "Different worlds. Real relevance." [level=2] [ref=e135]:
+          - generic [ref=e136]: Different worlds.
+          - generic [ref=e138]: Real relevance.
+        - paragraph [ref=e141]: From institutions shaping progress to creatives shaping culture, we build communications around the world your brand lives in.
+      - generic [ref=e142]:
+        - generic [ref=e143]: SECTOR COLLECTION
+        - generic [ref=e144]:
+          - heading "Four sectors, one editorial approach." [level=3] [ref=e145]
+          - generic [ref=e146]: 4 SECTORS
+        - paragraph [ref=e147]: Stories that connect purpose, business and culture with the audiences that matter.
+        - generic [ref=e148]:
+          - article [ref=e149]:
+            - generic [ref=e150]:
+              - heading "Impact & Development" [level=4] [ref=e151]
+              - link "Explore Impact & Development" [ref=e152] [cursor=pointer]:
+                - /url: /about/sectors/impact-and-development
+                - text: EXPLORE
+            - paragraph [ref=e156]: Foundations, nonprofits, CSR & advocacy. Stories that connect purpose with action.
+            - img "Volunteers collecting litter as part of a community environmental initiative; illustrative sector photography" [ref=e158]
+          - article [ref=e159]:
+            - generic [ref=e160]:
+              - heading "Media & Entertainment" [level=4] [ref=e161]
+              - link "Explore Media & Entertainment" [ref=e162] [cursor=pointer]:
+                - /url: /about/sectors/media-and-entertainment
+                - text: EXPLORE
+            - paragraph [ref=e166]: Talent, platforms & entertainment. Building visibility where culture and conversation happen.
+            - img "Loud Urban Choir performing at Bovi’s Guilty as Charged show in Lagos" [ref=e168]
+          - article [ref=e169]:
+            - generic [ref=e170]:
+              - heading "Corporate & Professional" [level=4] [ref=e171]
+              - link "Explore Corporate & Professional" [ref=e172] [cursor=pointer]:
+                - /url: /about/sectors/corporate-and-professional
+                - text: EXPLORE
+            - paragraph [ref=e176]: Companies, institutions, leaders & executives. A clear voice for business and credibility.
+            - img "EBA team members wearing branded T-shirts at The Red Room" [ref=e178]
+          - article [ref=e179]:
+            - generic [ref=e180]:
+              - heading "Culture & Creative Industries" [level=4] [ref=e181]
+              - link "Explore Culture & Creative Industries" [ref=e182] [cursor=pointer]:
+                - /url: /about/sectors/culture-and-creative-industries
+                - text: EXPLORE
+            - paragraph [ref=e186]: Creative businesses & cultural voices. Turning distinctive thinking into lasting relevance.
+            - img "Guests exchanging ideas at a Lounge Network gathering" [ref=e188]
+    - generic [ref=e189]:
+      - generic [ref=e190]:
+        - generic [ref=e191]: African-born. Globally connected.
+        - heading [level=2] [ref=e192]:
+          - text: Great connections.
+          - emphasis [ref=e193]: Across borders.
+        - paragraph [ref=e194]: Companies, communities and personal brands. Explore the people and places connected to our work.
+        - link "Meet our clients" [ref=e195] [cursor=pointer]:
+          - /url: /case-studies#client-portfolio
+        - generic "Client testimonials" [ref=e199]:
+          - generic [ref=e200]: WHAT OUR CLIENTS SAY
+          - group "Choose a client testimonial" [ref=e201]:
+            - button "Read Tega Agbosa’s testimonial" [pressed] [ref=e202] [cursor=pointer]
+            - button "Read Miss Amarachi’s testimonial" [ref=e203] [cursor=pointer]
+            - button "Read Ann Obaseki’s testimonial" [ref=e204] [cursor=pointer]
+            - button "Read Stephen Onaivi’s testimonial" [ref=e205] [cursor=pointer]
+          - generic [ref=e206]:
+            - blockquote [ref=e207]: “Every touch point exceeded my expectation.”
+            - link "Tega Agbosa CEO, Dinku Transactional" [ref=e208] [cursor=pointer]:
+              - /url: /services#client-tega-agbosa
+              - strong [ref=e209]: Tega Agbosa
+              - generic [ref=e210]: CEO, Dinku Transactional
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - generic [ref=e213]: THE EBA FOOTPRINT
+          - group "Map zoom controls" [ref=e219]:
+            - button "Zoom out map" [disabled] [ref=e220]
+            - status [ref=e222]: 1×
+            - button "Zoom in map" [ref=e223] [cursor=pointer]
+            - button "Reset map zoom" [disabled] [ref=e225]
+          - group "World map of EBA client locations" [ref=e229]:
+            - button "Show clients in Nigeria" [pressed] [ref=e231] [cursor=pointer]
+            - button "Show clients in Ghana" [ref=e234] [cursor=pointer]
+            - button "Show clients in South Africa" [ref=e237] [cursor=pointer]
+            - button "Show clients in Cotonou, Benin" [ref=e240] [cursor=pointer]
+            - button "Show clients in Dubai, UAE" [ref=e243] [cursor=pointer]
+            - button "Show clients in Kenya" [ref=e246] [cursor=pointer]
+            - button "Show clients in United Kingdom" [ref=e249] [cursor=pointer]
+          - paragraph [ref=e252]: Choose a location. Use + to magnify that area of the map.
+          - group "Explore client locations" [ref=e253]:
+            - button "Nigeria" [pressed] [ref=e254] [cursor=pointer]
+            - button "Ghana" [ref=e258] [cursor=pointer]
+            - button "South Africa" [ref=e262] [cursor=pointer]
+            - button "Cotonou, Benin" [ref=e266] [cursor=pointer]
+            - button "Dubai, UAE" [ref=e270] [cursor=pointer]
+            - button "Kenya" [ref=e274] [cursor=pointer]
+            - button "United Kingdom" [ref=e278] [cursor=pointer]
+        - generic [ref=e282]:
+          - generic [ref=e283]: CLIENTS & CONNECTIONS
+          - heading "Nigeria" [level=3] [ref=e284]
+          - paragraph [ref=e285]: 18 connections
+          - generic [ref=e286]:
+            - link "Afriex logo Afriex Companies" [ref=e287] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e288]:
+                - img "Afriex logo"
+              - strong [ref=e289]: Afriex
+              - generic [ref=e290]: Companies
+            - link "mediaReach OMD logo mediaReach OMD Companies" [ref=e291] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e292]:
+                - img "mediaReach OMD logo"
+              - strong [ref=e293]: mediaReach OMD
+              - generic [ref=e294]: Companies
+            - link "HostessNG logo HostessNG Companies" [ref=e295] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e296]:
+                - img "HostessNG logo"
+              - strong [ref=e297]: HostessNG
+              - generic [ref=e298]: Companies
+            - link "Loud Choir Africa logo Loud Choir Africa Companies" [ref=e299] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e300]:
+                - img "Loud Choir Africa logo"
+              - strong [ref=e301]: Loud Choir Africa
+              - generic [ref=e302]: Companies
+            - link "DDT Autos logo DDT Autos Companies" [ref=e303] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e304]:
+                - img "DDT Autos logo"
+              - strong [ref=e305]: DDT Autos
+              - generic [ref=e306]: Companies
+            - link "Hoardings Africa logo Hoardings Africa Companies" [ref=e307] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e308]:
+                - img "Hoardings Africa logo"
+              - strong [ref=e309]: Hoardings Africa
+              - generic [ref=e310]: Companies
+            - link "Maison86 logo Maison86 Companies" [ref=e311] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e312]:
+                - img "Maison86 logo"
+              - strong [ref=e313]: Maison86
+              - generic [ref=e314]: Companies
+            - link "Lounge Network logo Lounge Network Companies" [ref=e315] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e316]:
+                - img "Lounge Network logo"
+              - strong [ref=e317]: Lounge Network
+              - generic [ref=e318]: Companies
+            - link "Signal logo Signal Companies" [ref=e319] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e320]:
+                - img "Signal logo"
+              - strong [ref=e321]: Signal
+              - generic [ref=e322]: Companies
+            - link "Zutari Zutari Companies" [ref=e323] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e324]: Zutari
+              - strong [ref=e326]: Zutari
+              - generic [ref=e327]: Companies
+            - link "Play With Stephen (PWS) logo Play With Stephen (PWS) Companies" [ref=e328] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e329]:
+                - img "Play With Stephen (PWS) logo"
+              - strong [ref=e330]: Play With Stephen (PWS)
+              - generic [ref=e331]: Companies
+            - link "Talentville Africa logo Talentville Africa Companies" [ref=e332] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e333]:
+                - img "Talentville Africa logo"
+              - strong [ref=e334]: Talentville Africa
+              - generic [ref=e335]: Companies
+            - link "communiTEEbyeba logo communiTEEbyeba Events" [ref=e336] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e337]:
+                - img "communiTEEbyeba logo"
+              - strong [ref=e338]: communiTEEbyeba
+              - generic [ref=e339]: Events
+            - link "EBA Foundation EBA Foundation Foundations" [ref=e340] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e341]: EBA Foundation
+              - strong [ref=e343]: EBA Foundation
+              - generic [ref=e344]: Foundations
+            - link "Olston Foundation logo Olston Foundation Companies" [ref=e345] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e346]:
+                - img "Olston Foundation logo"
+              - strong [ref=e347]: Olston Foundation
+              - generic [ref=e348]: Companies
+            - link "Ann Obaseki logo Ann Obaseki Personal Brands" [ref=e349] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e350]:
+                - img "Ann Obaseki logo"
+              - strong [ref=e351]: Ann Obaseki
+              - generic [ref=e352]: Personal Brands
+            - link "Stephen Onaivi logo Stephen Onaivi Personal Brands" [ref=e353] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e354]:
+                - img "Stephen Onaivi logo"
+              - strong [ref=e355]: Stephen Onaivi
+              - generic [ref=e356]: Personal Brands
+            - link "Omoniyi Dada logo Omoniyi Dada Personal Brands" [ref=e357] [cursor=pointer]:
+              - /url: /case-studies#client-portfolio
+              - generic [ref=e358]:
+                - img "Omoniyi Dada logo"
+              - strong [ref=e359]: Omoniyi Dada
+              - generic [ref=e360]: Personal Brands
+    - generic [ref=e361]:
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - generic [ref=e364]: How we do
+          - heading "Clarity first. Then momentum." [level=2] [ref=e365]: Clarity first. Thenmomentum.
+        - link "Let’s find your direction" [ref=e366] [cursor=pointer]:
+          - /url: /get-in-touch
+      - generic [ref=e370]:
+        - article [ref=e371]:
+          - generic [ref=e372]: 01 / DISCOVER
+          - heading "Find." [level=3] [ref=e376]
+          - paragraph [ref=e377]: We get close to your brand, your challenge and your audience. Before we make noise, we ask the right questions.
+          - generic [ref=e378]: INSIGHT. CLARITY. CONTEXT.
+        - article [ref=e379]:
+          - generic [ref=e380]: 02 / DESIGN
+          - heading "Create." [level=3] [ref=e384]
+          - paragraph [ref=e385]: We turn insight into a clear strategy, distinctive ideas and communications with a reason to exist.
+          - generic [ref=e386]: STRATEGY. STORY. COMMUNICATION.
+        - article [ref=e387]:
+          - generic [ref=e388]: 03 / DELIVER
+          - heading "Execute." [level=3] [ref=e392]
+          - paragraph [ref=e393]: We bring the plan to life across channels, platforms and experiences — keeping every moving part aligned.
+          - generic [ref=e394]: CAMPAIGNS. CONTENT. EXPERIENCES.
+    - generic [ref=e395]:
+      - img "EBA bottle, cup, shirt and tote bag collection mockup" [ref=e397]
+      - generic [ref=e398]:
+        - text: EBA SHOP / COLLECTION PREVIEW
+        - heading [level=2] [ref=e399]:
+          - text: A little EBA.
+          - emphasis [ref=e400]: For your everyday.
+        - paragraph [ref=e401]: Water bottles, cups, signature tees and more. Take a first look at the EBA merchandise collection.
+        - link "Explore EBA Shop" [ref=e402] [cursor=pointer]:
+          - /url: /shop
+  - generic [ref=e407]:
+    - generic [ref=e408]:
+      - generic [ref=e409]: STAY AHEAD OF THE CONVERSATION
+      - heading "Your next chapter deserves to be seen." [level=2] [ref=e410]: Your next chapterdeserves to be seen.
+      - paragraph [ref=e411]: Tell us what you’re building, or join our newsletter for ideas on brands, communications and experiences.
+      - link "Start a Conversation" [ref=e412] [cursor=pointer]:
+        - /url: mailto:admin@enibrand.com
+    - generic [ref=e416]:
+      - heading "Keep the ideas coming." [level=3] [ref=e417]
+      - paragraph [ref=e418]: Practical thinking from EBA, delivered to your inbox.
+      - generic [ref=e419]:
+        - generic [ref=e420]: FIRST NAME
+        - textbox "FIRST NAME" [ref=e421]:
+          - /placeholder: Your first name
+        - generic [ref=e422]: Email address
+        - textbox "Email address" [ref=e423]:
+          - /placeholder: Your email address
+        - button "Join The Newsletter" [ref=e424] [cursor=pointer]
+  - contentinfo [ref=e428]:
+    - generic [ref=e429]:
+      - generic [ref=e430]:
+        - generic [ref=e431]:
+          - link "EBA home" [ref=e432] [cursor=pointer]:
+            - /url: /#site-top
+            - text: eba.
+          - paragraph [ref=e433]: Brand architecture, strategic communications and experiences that make your story matter.
+          - generic [ref=e434]: VISIBILITY. CREDIBILITY. IMPACT.
+          - link "Get to know EBA" [ref=e435] [cursor=pointer]:
+            - /url: /about/our-story
+        - navigation "Explore EBA" [ref=e439]:
+          - heading "Explore EBA" [level=3] [ref=e440]
+          - link "Meet the Founder" [ref=e441] [cursor=pointer]:
+            - /url: /about/meet-the-founder
+          - link "Our Work" [ref=e442] [cursor=pointer]:
+            - /url: /case-studies
+          - link "Events" [ref=e443] [cursor=pointer]:
+            - /url: /events
+          - link "FAQs" [ref=e444] [cursor=pointer]:
+            - /url: /about/faqs
+          - link "Stories" [ref=e445] [cursor=pointer]:
+            - /url: /stories
+          - link "EBA Shop" [ref=e446] [cursor=pointer]:
+            - /url: /shop
+          - link "Careers" [ref=e447] [cursor=pointer]:
+            - /url: mailto:admin@enibrand.com?subject=Careers%20at%20EBA
+        - navigation "Our expertise" [ref=e448]:
+          - heading "Our Expertise" [level=3] [ref=e449]
+          - link "Brand Strategy & Positioning" [ref=e450] [cursor=pointer]:
+            - /url: /services/brand-and-reputation
+          - link "PR & Communications" [ref=e451] [cursor=pointer]:
+            - /url: /services/pr-and-strategic-communications
+          - link "Content & Creative" [ref=e452] [cursor=pointer]:
+            - /url: /services/content-and-creative
+          - link "Events & Production" [ref=e453] [cursor=pointer]:
+            - /url: /services/experiences-and-activations
+          - link "Websites & Digital Experiences" [ref=e454] [cursor=pointer]:
+            - /url: /services
+          - link "B2B Solutions" [ref=e455] [cursor=pointer]:
+            - /url: /services/b2b
+        - generic [ref=e456]:
+          - heading "Get in Touch" [level=3] [ref=e457]
+          - link "info@enibrand.com" [ref=e458] [cursor=pointer]:
+            - /url: mailto:info@enibrand.com
+          - paragraph [ref=e463]:
+            - generic [ref=e467]: Lagos, Nigeria
+          - paragraph [ref=e468]:
+            - generic [ref=e472]: Monday – Friday9:00am – 6:00pm WAT
+      - generic [ref=e473]:
+        - generic [ref=e474]: © 2026 Eni Brand Architect. All rights reserved.
+        - generic [ref=e475]: Strategy. Story. Lasting impact.
+        - link "Back to top" [ref=e476] [cursor=pointer]:
+          - /url: "#site-top"
+  - button "Open Next.js Dev Tools" [ref=e484] [cursor=pointer]

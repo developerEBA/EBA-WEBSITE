@@ -1,0 +1,177 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - link "EBA home" [ref=f4e3] [cursor=pointer]:
+      - /url: /#site-top
+      - text: eba.
+    - navigation "Main navigation" [ref=f4e4]:
+      - link "Home" [ref=f4e5] [cursor=pointer]:
+        - /url: /
+      - button "About Us" [ref=f4e7] [cursor=pointer]
+      - generic [ref=f4e11]:
+        - link "Our Services" [ref=f4e12] [cursor=pointer]:
+          - /url: /services
+        - button "Browse our services" [ref=f4e13] [cursor=pointer]
+      - link "Event" [ref=f4e16] [cursor=pointer]:
+        - /url: /events
+      - link "Case Studies" [ref=f4e17] [cursor=pointer]:
+        - /url: /case-studies
+      - link "Stories" [ref=f4e18] [cursor=pointer]:
+        - /url: /stories
+      - link "Shop" [ref=f4e19] [cursor=pointer]:
+        - /url: /shop
+    - link "Get in Touch" [ref=f4e23] [cursor=pointer]:
+      - /url: /get-in-touch
+  - main [ref=f4e27]:
+    - generic [ref=f4e28]:
+      - generic "EBA brand film" [ref=f4e29]
+      - button "Play background video" [ref=f4e30] [cursor=pointer]
+      - generic [ref=f4e34]:
+        - link "Our services" [ref=f4e35] [cursor=pointer]:
+          - /url: /services
+        - generic [ref=f4e38]:
+          - generic [ref=f4e39]:
+            - generic [ref=f4e40]: EBA expertise / 03
+            - heading "Marketing & Amplification" [level=1] [ref=f4e41]
+          - generic [ref=f4e42]:
+            - paragraph [ref=f4e43]: Give a strong idea room to travel.
+            - link "Discuss your brief" [ref=f4e44] [cursor=pointer]:
+              - /url: /consultation?service=marketing-and-amplification
+    - generic [ref=f4e48]:
+      - generic [ref=f4e49]:
+        - generic [ref=f4e50]:
+          - generic [ref=f4e51]: The work
+          - heading "Connect your message with relevant audiences through campaigns, content and intentional distribution." [level=2] [ref=f4e52]
+        - paragraph [ref=f4e54]: "At EBA, we believe a strong story still needs reach. We turn your brand and communications into marketing that gets noticed and drives action: planned, paid and measured. From social and digital campaigns to influencer and partner activity, we put your message in front of the right people and keep improving how it performs."
+      - generic [ref=f4e55]:
+        - generic [ref=f4e56]:
+          - generic [ref=f4e57]: How we approach it
+          - heading [level=2] [ref=f4e58]:
+            - text: Clear thinking.
+            - emphasis [ref=f4e59]: Work that moves.
+        - generic [ref=f4e60]:
+          - paragraph [ref=f4e61]: "Amplification works when it is built on a clear objective. We start with what you need the campaign to achieve, then choose the audiences, channels and budget that will get you there. Every campaign is planned end to end: the creative idea, the content, the placement and the way we measure results."
+          - paragraph [ref=f4e62]: We don't set and forget. We track performance as it runs, learn from what is working, and adjust, so your spend and your message keep earning their place.
+          - paragraph [ref=f4e63]:
+            - strong [ref=f4e64]: What you get
+            - text: A campaign plan with the content, channel mix and reporting to launch, track and improve your results.
+      - generic [ref=f4e65]:
+        - generic [ref=f4e66]:
+          - generic [ref=f4e67]:
+            - generic [ref=f4e68]: Our capabilities
+            - heading "What we can help with" [level=2] [ref=f4e69]
+          - paragraph [ref=f4e70]: Choose the support that fits your brief. We can deliver it as a focused service or connect it with the rest of your strategy.
+        - list [ref=f4e71]:
+          - listitem [ref=f4e72]:
+            - generic [ref=f4e73]: "01"
+            - generic [ref=f4e74]:
+              - heading "Campaign strategy & planning" [level=3] [ref=f4e75]
+              - paragraph [ref=f4e76]: Set clear objectives and build the plan, audience targeting and timeline to meet them.
+          - listitem [ref=f4e77]:
+            - generic [ref=f4e78]: "02"
+            - generic [ref=f4e79]:
+              - heading "Paid media & advertising" [level=3] [ref=f4e80]
+              - paragraph [ref=f4e81]: Plan and manage paid placements across digital, social and out-of-home so every naira works harder.
+          - listitem [ref=f4e82]:
+            - generic [ref=f4e83]: "03"
+            - generic [ref=f4e84]:
+              - heading "Influencer & partnership marketing" [level=3] [ref=f4e85]
+              - paragraph [ref=f4e86]: Match your brand with creators, ambassadors and partners your audience already trusts.
+          - listitem [ref=f4e87]:
+            - generic [ref=f4e88]: "04"
+            - generic [ref=f4e89]:
+              - heading "Performance tracking & reporting" [level=3] [ref=f4e90]
+              - paragraph [ref=f4e91]: Measure reach, engagement and results, then turn the numbers into clear next steps.
+          - listitem [ref=f4e92]:
+            - generic [ref=f4e93]: "05"
+            - generic [ref=f4e94]:
+              - heading "Sponsorship & brand partnerships" [level=3] [ref=f4e95]
+              - paragraph [ref=f4e96]: Find, negotiate and activate sponsorships that put your brand in the right rooms.
+    - generic [ref=f4e97]:
+      - generic [ref=f4e98]:
+        - generic [ref=f4e99]: Keep exploring
+        - heading "Connected expertise." [level=2] [ref=f4e100]
+      - generic [ref=f4e101]:
+        - link "Brand & Reputation" [ref=f4e102] [cursor=pointer]:
+          - /url: /services/brand-and-reputation
+        - link "PR & Strategic Communications" [ref=f4e106] [cursor=pointer]:
+          - /url: /services/pr-and-strategic-communications
+        - link "Social Media & Community" [ref=f4e110] [cursor=pointer]:
+          - /url: /services/social-media-and-community
+        - link "Content & Creative" [ref=f4e114] [cursor=pointer]:
+          - /url: /services/content-and-creative
+        - link "Experiences & Activations" [ref=f4e118] [cursor=pointer]:
+          - /url: /services/experiences-and-activations
+  - generic [ref=f4e123]:
+    - generic [ref=f4e124]:
+      - generic [ref=f4e125]: STAY AHEAD OF THE CONVERSATION
+      - heading "Your next chapter deserves to be seen." [level=2] [ref=f4e126]: Your next chapterdeserves to be seen.
+      - paragraph [ref=f4e127]: Tell us what you’re building, or join our newsletter for ideas on brands, communications and experiences.
+      - link "Start a Conversation" [ref=f4e128] [cursor=pointer]:
+        - /url: mailto:admin@enibrand.com
+    - generic [ref=f4e132]:
+      - heading "Keep the ideas coming." [level=3] [ref=f4e133]
+      - paragraph [ref=f4e134]: Practical thinking from EBA, delivered to your inbox.
+      - generic [ref=f4e135]:
+        - generic [ref=f4e136]: FIRST NAME
+        - textbox "FIRST NAME" [ref=f4e137]:
+          - /placeholder: Your first name
+        - generic [ref=f4e138]: Email address
+        - textbox "Email address" [ref=f4e139]:
+          - /placeholder: Your email address
+        - button "Join The Newsletter" [ref=f4e140] [cursor=pointer]
+  - contentinfo [ref=f4e144]:
+    - generic [ref=f4e145]:
+      - generic [ref=f4e146]:
+        - generic [ref=f4e147]:
+          - link "EBA home" [ref=f4e148] [cursor=pointer]:
+            - /url: /#site-top
+            - text: eba.
+          - paragraph [ref=f4e149]: Brand architecture, strategic communications and experiences that make your story matter.
+          - generic [ref=f4e150]: VISIBILITY. CREDIBILITY. IMPACT.
+          - link "Get to know EBA" [ref=f4e151] [cursor=pointer]:
+            - /url: /about/our-story
+        - navigation "Explore EBA" [ref=f4e155]:
+          - heading "Explore EBA" [level=3] [ref=f4e156]
+          - link "Meet the Founder" [ref=f4e157] [cursor=pointer]:
+            - /url: /about/meet-the-founder
+          - link "Our Work" [ref=f4e158] [cursor=pointer]:
+            - /url: /case-studies
+          - link "Events" [ref=f4e159] [cursor=pointer]:
+            - /url: /events
+          - link "FAQs" [ref=f4e160] [cursor=pointer]:
+            - /url: /about/faqs
+          - link "Stories" [ref=f4e161] [cursor=pointer]:
+            - /url: /stories
+          - link "EBA Shop" [ref=f4e162] [cursor=pointer]:
+            - /url: /shop
+          - link "Careers" [ref=f4e163] [cursor=pointer]:
+            - /url: mailto:admin@enibrand.com?subject=Careers%20at%20EBA
+        - navigation "Our expertise" [ref=f4e164]:
+          - heading "Our Expertise" [level=3] [ref=f4e165]
+          - link "Brand Strategy & Positioning" [ref=f4e166] [cursor=pointer]:
+            - /url: /services/brand-and-reputation
+          - link "PR & Communications" [ref=f4e167] [cursor=pointer]:
+            - /url: /services/pr-and-strategic-communications
+          - link "Content & Creative" [ref=f4e168] [cursor=pointer]:
+            - /url: /services/content-and-creative
+          - link "Events & Production" [ref=f4e169] [cursor=pointer]:
+            - /url: /services/experiences-and-activations
+          - link "Websites & Digital Experiences" [ref=f4e170] [cursor=pointer]:
+            - /url: /services
+          - link "B2B Solutions" [ref=f4e171] [cursor=pointer]:
+            - /url: /services/b2b
+        - generic [ref=f4e172]:
+          - heading "Get in Touch" [level=3] [ref=f4e173]
+          - link "info@enibrand.com" [ref=f4e174] [cursor=pointer]:
+            - /url: mailto:info@enibrand.com
+          - paragraph [ref=f4e179]:
+            - generic [ref=f4e183]: Lagos, Nigeria
+          - paragraph [ref=f4e184]:
+            - generic [ref=f4e188]: Monday – Friday9:00am – 6:00pm WAT
+          - generic [ref=f4e189]: Rooted in Africa.Built for a wider conversation.
+      - generic [ref=f4e190]:
+        - generic [ref=f4e191]: © 2026 Eni Brand Architect. All rights reserved.
+        - generic [ref=f4e192]: Strategy. Story. Lasting impact.
+        - link "Back to top" [ref=f4e193] [cursor=pointer]:
+          - /url: "#site-top"
+  - button "Open Next.js Dev Tools" [ref=f4e201] [cursor=pointer]

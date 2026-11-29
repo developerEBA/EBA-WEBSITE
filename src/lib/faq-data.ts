@@ -1,70 +1,96 @@
-// Draft answers for the design preview; review before publication.
 export const faqTopics = [
- { id: "general", title: "General Questions", items: [
-  ["What does Eni Brand Architect do?", "EBA connects brand strategy, public relations, marketing, content and experiences. We help organisations become clearer about what they stand for, communicate that value and build meaningful connections with their audiences."],
-  ["Do I need to know exactly which service I need before contacting EBA?", "No. Start with your challenge or ambition. We can explore your audience, current position and priorities together, then recommend the combination of services that makes sense."],
-  ["Can several EBA services be combined in one project?", "Yes. A project can bring together strategy, PR, creative content, marketing and event support under one coordinated plan, with a clear scope for each part of the work."],
-  ["Can I hire EBA for only one service?", "Yes. You can work with us on a focused piece of work, such as a positioning exercise, a campaign, a content production or an event. We agree the deliverables before starting."],
-  ["Who does EBA work with?", "Our approach is designed for founders, established organisations, creative businesses and impact-led platforms. The starting point is a clear challenge and a willingness to build purposeful work."],
-  ["Does EBA work with clients outside Nigeria?", "Projects can be scoped for audiences across markets. We discuss location, cultural context, collaboration requirements and any local production needs during the initial conversation."],
-  ["How do I get started?", "Send a short introduction, your goals and any timeline you have in mind through our contact link. We will arrange an initial conversation to understand the brief and outline a practical next step."]
- ]},
- { id: "pr", title: "Public Relations & Communications", items: [
-  ["What does EBA’s PR service cover?", "A PR brief can include communications strategy, message development, media outreach, press materials, spokesperson preparation and campaign coordination. The exact scope is shaped around your audience and objectives."],
-  ["Can EBA help my brand get media coverage?", "We can develop a relevant story, prepare your materials and approach appropriate media contacts. Editorial decisions remain with each publication, so coverage is never promised as a guaranteed outcome."],
-  ["Do you write and distribute press releases?", "Press release writing and targeted distribution can be included in a communications brief. We first establish what is newsworthy and which audiences and outlets the announcement should reach."],
-  ["Can EBA guarantee that a publication will feature my brand?", "No. Earned media depends on editorial judgement, timing and relevance. Any paid placements would be discussed separately and identified clearly in the proposal."],
-  ["Does EBA handle crisis communication?", "A brief can include response planning, message preparation and communications coordination. We would first assess the situation, urgency and specialist support required before agreeing the scope."],
-  ["Can you arrange podcast appearances?", "We can identify suitable podcasts, shape an interview angle and support outreach. Booking depends on the producer’s interest, scheduling and the relevance of your story."]
- ]},
- { id: "brand", title: "Brand Strategy & Positioning", items: [
-  ["What is brand strategy?", "Brand strategy defines who you are, who you serve, what makes you relevant and how you want to be understood. It gives your identity, communications and customer experience a shared direction."],
-  ["Do I need brand strategy if I already have a logo?", "A logo is one expression of a brand. Strategy helps determine the meaning behind it: your audience, promise, positioning, personality and messages. Existing visual assets can be reviewed as part of that process."],
-  ["What does EBA’s brand strategy & positioning service include?", "A project may include discovery, audience and competitor research, positioning, a value proposition, messaging, tone of voice and practical recommendations. Your proposal will identify the specific outputs."],
-  ["Can EBA reposition an existing brand?", "Yes. Repositioning begins with understanding what should change and what existing equity should be kept. We then clarify the new direction and how to introduce it to your audiences."],
-  ["Do you create logos and visual identities?", "Visual identity development can be scoped alongside strategy, including a logo system, typography, colour palette and key applications. Design deliverables are agreed in advance."],
-  ["What are brand guidelines?", "Brand guidelines document how your brand should look, sound and behave. They help teams and partners use your identity and messages consistently across different channels."]
- ]},
- { id: "marketing", title: "Marketing & Advertising", items: [
-  ["What marketing and advertising services does EBA offer?", "A marketing brief can cover campaign planning, audience targeting, creative development, channel selection and performance reporting. We recommend channels around the goal, rather than starting with a fixed package."],
-  ["Which digital advertising platforms do you work with?", "Platform selection depends on your audience and objective. A proposal may consider social, search, video or other relevant channels, with platform access, budgets and reporting agreed before launch."],
-  ["Can you help us decide where to advertise?", "Yes. We assess who you need to reach, the action you want them to take, your budget and your current assets, then recommend a channel mix and a practical testing approach."],
-  ["Does EBA run influencer campaigns?", "An influencer brief can include creator selection, campaign messaging, coordination and reporting. Suitability, deliverables, disclosure requirements and creator fees would be reviewed before approval."],
-  ["Do you handle billboard and outdoor advertising?", "Outdoor advertising can form part of an integrated campaign. Locations, production specifications, placement availability and supplier costs would be confirmed during planning."],
-  ["How much should I spend on advertising?", "There is no single budget that fits every brand. We start with your objective, audience, market and timeline, then separate media spend from creative and management costs in the proposal."]
- ]},
- { id: "production", title: "Media Production & Event Coverage", items: [
-  ["What does media production & event coverage include?", "A production scope can include planning, photography, filming, interviews, editing and channel-ready deliverables. We agree the crew, schedule, formats and delivery dates around your event or campaign."],
-  ["Does EBA only cover events, or can you help produce them too?", "Coverage and event production can be discussed as separate or combined workstreams. Your brief will help establish whether you need documentation, creative direction, coordination or a wider experience plan."],
-  ["Can you create short-form videos for social media?", "Yes. Short-form edits can be planned for the platforms you use, including vertical formats, captions and cut-downs. The number and length of edits are agreed before production."],
-  ["Do you produce long-form videos?", "Longer films, interviews and event edits can be scoped around your story and distribution plan. We establish the structure, shoot requirements and review process before filming."],
-  ["Does EBA produce podcasts?", "Podcast work can include concept development, recording support, editing and promotional assets. We would agree whether you need a single episode, a pilot or a continuing series."],
-  ["Can you capture behind-the-scenes content at our event?", "Yes. Behind-the-scenes coverage can be included in the shoot plan so that the team captures both the main experience and the people and preparation behind it."]
- ]},
- { id: "content", title: "Content & Creative Strategy", items: [
-  ["What does content & creative strategy include?", "It connects your brand’s goals with the stories, formats and channels that will communicate them. A scope may include content pillars, campaign concepts, tone of voice and an editorial plan."],
-  ["Can EBA create a content calendar for my brand?", "Yes. A calendar can map themes, formats, publishing dates and responsibilities. We build it around your audience, available resources and the business priorities that content should support."],
-  ["Do you offer copywriting?", "Copywriting can be scoped for websites, campaigns, social media, scripts and brand materials. We agree the audience, tone, length, deliverables and revision rounds at the start."],
-  ["Can EBA create motion graphics?", "Motion assets can be included in a creative production brief. We first agree the concept, style, duration, formats and any voice-over or music requirements."],
-  ["Do you offer 3D design?", "If a brief needs 3D, we assess the required output and specialist production needs before confirming scope, feasibility and timing. This can include visualisation or campaign assets."],
-  ["Can you create only campaign visuals without managing my social media?", "Yes. Creative asset production can be a standalone project. Your team can manage publishing while we deliver the agreed campaign visuals and supporting guidance."]
- ]},
- { id: "b2b", title: "B2B Solutions", items: [
-  ["What are EBA’s B2B solutions?", "They are tailored support arrangements for businesses and partner teams that need additional strategy, communications or production capacity. We define responsibilities, deliverables and collaboration processes together."],
-  ["Can EBA work as an extension of our existing team?", "Yes. An embedded support model can be scoped to complement your internal team, with clear points of contact, approval workflows and a shared delivery schedule."],
-  ["Do you provide white-label services?", "White-label arrangements can be discussed where the working model is appropriate. Confidentiality, ownership, client communication and delivery responsibilities must be agreed before work begins."],
-  ["Can you help us find specialist service providers?", "We can help identify the specialist capabilities a project needs and discuss coordination support. Any external supplier, scope and cost would be subject to your approval."],
-  ["Can EBA support only one part of a larger campaign?", "Yes. We can take responsibility for an agreed workstream while collaborating with your wider team or agency partners. Clear handovers and ownership help keep the campaign connected."],
-  ["Do you support brand-to-brand collaborations?", "A collaboration brief can include partner fit, the shared story, creative development and activation planning. We begin by clarifying what value the partnership should create for each audience."]
- ]},
- { id: "web", title: "Website Development & Management", items: [
-  ["What types of websites does EBA build?", "A website brief can range from a brand or corporate site to a campaign experience or content-led platform. We confirm the features, content structure and technical requirements during discovery."],
-  ["Does EBA design and develop the website?", "Design and development can be scoped together, from information architecture and visual design to implementation and launch checks. The proposal sets out the work included at each stage."],
-  ["Can you redesign an existing website?", "Yes. We begin by reviewing what works, what creates friction and what the site needs to achieve. The redesign can then address structure, content, visual identity and functionality."],
-  ["Will I be able to update the website myself?", "If self-editing is part of the brief, we can plan suitable content management and provide handover guidance. The editable areas and user roles should be agreed during planning."],
-  ["Will my website work on mobile devices?", "Responsive layouts should be part of the agreed website scope. Pages are designed and checked across representative mobile, tablet and desktop sizes before handover."],
-  ["Does EBA manage websites after launch?", "Post-launch support can be arranged separately. We discuss content updates, monitoring, technical maintenance and response expectations so the ongoing responsibilities are clear."],
-  ["Do you provide website maintenance?", "Maintenance can include agreed technical updates, backups, content support and routine checks. Coverage depends on the platform and support arrangement selected for your site."],
-  ["How long does it take to build a website?", "Timing depends on the number of pages, features, content readiness and review cycles. We provide a realistic schedule after discovery and identify the inputs needed from your team."]
- ]}
+  {
+    id: "general",
+    title: "General Questions",
+    items: [
+      ["What does EBA do?", "Eni Brand Architect (EBA) helps organisations, leaders and creatives build brands people understand and trust. We work across six areas: brand and reputation, PR and strategic communications, marketing and amplification, experiences and activations, social media and community, and content and creative. Together they give you one partner for how you are seen, heard and remembered."],
+      ["What does ‘brand architecture’ mean?", "Brand architecture is the way a brand is structured and communicated: what you stand for, how your offers and audiences fit together, and how everything you say and do reinforces your value and your story. We approach it like building a house. Positioning is the foundation, messaging and identity are the structure, and communications and content are what people see from the street."],
+      ["How is EBA different from a typical PR or marketing agency?", "Most agencies specialise in one discipline. At EBA, we connect them. Strategy, public relations, content, digital media and events are planned together, so your message stays consistent wherever people meet it. We also take an editorial approach, which means we look for the real story in your work rather than just producing volume."],
+      ["Who does EBA work with?", "We work with various types of clients, including but not limited to: impact and development organisations (foundations, nonprofits and CSR teams), media and entertainment talent and platforms, corporate and professional leaders and businesses, and creative businesses and cultural voices. If you have a story to tell and an audience you need to reach, we can help."],
+      ["Do I need to know exactly which service I need before contacting EBA?", "No. Most clients come to us with a goal, such as a launch, a reputation issue or a need for more visibility, rather than a service in mind. That's what our consultations are for. We'll talk through where you are and what you want to achieve, then recommend the right approach and the services that fit."],
+      ["Can I hire EBA for one service, or combine several?", "Both are possible. You can bring us in for a single service, such as a press launch or a social media strategy. Many clients combine several, because services work better together: a brand strategy shapes the PR, which shapes the content and the events. We'll recommend a scope that fits your goals and budget."],
+      ["Do you work on retainer or on one-off projects?", "We do both. One-off projects suit specific moments like a launch, an event or a campaign. Retainers suit ongoing work such as social media, PR and content, where consistency matters most."],
+      ["Does EBA work with clients outside Nigeria?", "Yes. We are African-born and globally connected, and we work with clients across borders. If you are outside Nigeria, get in touch, and we will talk through how we can work together."],
+      ["How do I get started?", "Use the ‘Get in Touch’ button and tell us about your organisation and what you want to achieve. We'll then arrange a consultation to understand your goals and recommend a way forward."],
+    ],
+  },
+  {
+    id: "pr",
+    title: "Public Relations & Communications Questions",
+    items: [
+      ["What does EBA's PR service cover?", "Our PR and strategic communications service helps you shape the story the public hears and get it in front of the right people. That includes media relations, press releases and announcements, communications strategy, press conferences and media events, executive thought leadership, crisis communications, and award entries."],
+      ["Can EBA help my brand get media coverage?", "Yes. We build the story, prepare the materials and pitch it to journalists and outlets that suit your audience. We focus on newsworthy angles rather than volume, because coverage that is relevant to your audience is worth more than coverage that's easy to get."],
+      ["Do you write and distribute press releases?", "Yes. We write press releases and announcements, then distribute them to the media contacts and outlets best suited to the story. We prepare supporting materials, such as press kits and media invitations, when the moment calls for it."],
+      ["Can EBA guarantee that a publication will feature my brand?", "No, and we would be wary of any agency that says it can. Editors decide what they publish, and no one can promise coverage. What we can do is make your story as strong and as relevant as possible, present it to the right people at the right time, and follow up. We report on the coverage we secure so you can see what is working."],
+      ["Can EBA arrange interviews, podcast appearances and speaking opportunities?", "Yes. We identify and pitch interviews, podcasts, panels and speaking opportunities that suit your story and your audience, and we prepare you for them with key messages and briefing notes."],
+      ["Does EBA handle crisis communication?", "Yes. When the conversation turns against you, we help you respond quickly and calmly, with holding statements, stakeholder updates and clear guidance for your brand. We also help you prepare in advance, so you have a plan before you need one."],
+      ["How do you measure the success of PR?", "We agree the goals with you at the start, such as awareness, reputation, or audience reach, then track coverage, reach, sentiment and the audience response. PR builds over time rather than overnight, so we report regularly and use the results to improve each round."],
+    ],
+  },
+  {
+    id: "brand",
+    title: "Brand Strategy & Positioning",
+    items: [
+      ["What is brand strategy?", "Brand strategy is the plan for how your brand is positioned, understood and remembered. It defines what you stand for, who you serve, what makes you different and how you speak, so every decision and communication points the same way. A logo is how a brand looks. A strategy is why it exists and how it behaves."],
+      ["Do I need brand strategy if I already have a logo?", "Yes, in most cases. A logo identifies you, but it doesn't tell people why you matter or why they should choose you. Without a strategy, a brand tends to say different things in different places. A strategy gives your logo, your messaging and your communications one clear direction."],
+      ["What does EBA's brand strategy & positioning service include?", "We start with your purpose, audience and business ambitions, then define your positioning, key messages, voice and narrative. You receive a shared brand foundation: a clear direction for how you show up, which your team can use in everyday decisions. Depending on your needs, this can extend to brand architecture, identity, guidelines and a rollout plan."],
+      ["Can EBA reposition an existing brand?", "Yes. Brands often need repositioning when the market shifts, the business grows or the way people see you no longer matches who you are. We review how you are currently understood, agree where you want to be, and shape the messaging and identity to get there."],
+      ["Do you create logos and visual identities?", "Yes. We create visual identities, including logos, colours, typography and supporting design assets, built on a clear brand strategy so the look reflects the story."],
+      ["What are brand guidelines?", "Brand guidelines are the rulebook for your brand. They set out how to use your logo, colours, typography, tone of voice and messaging, so everyone who communicates for you does it consistently. We build them to be practical, so your team and any outside suppliers can apply them easily."],
+      ["Can EBA help protect and manage my reputation?", "Yes. Reputation is part of what we do alongside brand. We help you plan how to build credibility, track how you are perceived, and respond when the conversation changes. For urgent situations, see our crisis communication support under Public Relations & Communications."],
+      ["Do you work with individuals, or only organisations?", "Both. We work with companies, institutions and organisations, and we also help founders, executives and public figures build a personal brand and a credible public presence."],
+    ],
+  },
+  {
+    id: "marketing",
+    title: "Marketing & Advertising",
+    items: [
+      ["What marketing and advertising services does EBA offer?", "We plan and run campaigns that take your message to the right audiences. That includes campaign strategy, paid advertising on digital and social platforms, influencer and partnership marketing, outdoor advertising, digital and email marketing, sponsorship and brand partnerships, and performance reporting."],
+      ["Which digital advertising platforms do you work with?", "We work across the main digital and social platforms, including Meta (Facebook and Instagram), Google, YouTube, LinkedIn, X and TikTok, and choose the mix based on where your audience actually spends time."],
+      ["Can you help us decide where to advertise?", "Yes. We start with your goal and your audience, then recommend the channels, formats and timing that will reach them best. We'd rather put your budget behind a few channels that work than spread it thinly across many."],
+      ["Does EBA run influencer campaigns?", "Yes. We match your brand with creators, ambassadors and partners your audience already trusts, then manage the brief, the content and the reporting. We choose partners for audience fit and credibility, not just follower count."],
+      ["How much should I spend on advertising?", "There's no single right figure, because it depends on your goals, your audience and how quickly you want results. We usually start by agreeing what you want the campaign to achieve, then recommend a budget and channel mix to match. Book a consultation and we can talk through a realistic range for your situation."],
+      ["How do you measure the results of an advertising campaign?", "We agree the goals at the start, such as reach, engagement, enquiries or sales, then track performance while the campaign runs and report on it. If something isn't working, we adjust rather than wait until the end."],
+      ["Is ad spend included in your fees?", "Our fees cover strategy, creative, management and reporting. The advertising budget itself, the amount paid to platforms and media owners, is separate."],
+    ],
+  },
+  {
+    id: "production",
+    title: "Media Production & Event Coverage",
+    items: [
+      ["What does media production & event coverage include?", "We capture and produce the content that tells your story, in photo, video and audio. That includes event photography and video, short-form and long-form video, podcasts and behind-the-scenes content, all produced to a consistent standard and ready to publish."],
+      ["Does EBA only cover events, or can you help produce them too?", "Both. We can cover an event that you are running, or we can plan and produce the whole event, from concept and programme to sponsors, coordination and on-the-day delivery. Many clients combine the two, so the same team that plans the moment also captures it."],
+      ["Can you create short-form videos for social media?", "Yes. We produce short, platform-ready videos for Instagram, TikTok, LinkedIn and other channels, built around your brand voice and designed to be watched quickly. We can work from a live event, a shoot or existing material."],
+      ["Do you produce long-form videos?", "Yes. This includes brand films, interviews, event recaps, documentaries and campaign content. We plan the story, script and shoot, then edit it for the platform where it will live."],
+      ["Can you capture behind-the-scenes content at our event?", "Yes. Behind-the-scenes content gives your audience a closer look: preparation, arrivals, reactions and moments from the day. It also gives you extra material to share during and after the event."],
+      ["How far in advance should I book?", "As early as you can. Earlier booking gives us time to plan the coverage, brief the team and confirm availability. If your event is close, still contact us, and we will tell you honestly what we can do in the time available."],
+    ],
+  },
+  {
+    id: "content",
+    title: "Content & Creative Strategy",
+    items: [
+      ["What does content & creative strategy include?", "We decide what you should say, in what form, and how often, then produce it. That includes content strategy and calendars, copywriting, editorial and long-form writing, graphic design, motion graphics and campaign visuals, all built to keep your brand looking and sounding consistent."],
+      ["Can EBA create a content calendar for my brand?", "Yes. We plan the themes, formats and publishing rhythm around your goals, audiences and key dates, so your content is steady and purposeful rather than rushed. We review what's performing and adjust the next round."],
+      ["Do you offer copywriting?", "Yes. We write for websites, campaigns, social media, presentations, press materials and more, in a voice that sounds like your brand. If you don't yet have a defined voice, we can help shape that first."],
+      ["Can EBA create motion graphics?", "Yes. We create animated graphics, explainer visuals and social media animations that bring information and campaigns to life."],
+      ["Can you create only campaign visuals without managing my social media?", "Yes. You can hire us just for the visuals, such as graphics, videos and campaign assets, and keep running your channels yourself. If you later want us to handle publishing and community management, our Social Media & Community service can pick that up."],
+      ["Can EBA write articles, newsletters and thought-leadership content?", "Yes. We write features, articles, newsletters, executive thought-leadership pieces and long-form stories, with an editorial eye that finds the real story in your work rather than just filling space."],
+      ["Do you design presentations, decks and reports?", "Yes. We design and write presentations, pitch decks, company reports and similar documents, so your ideas are clear, credible and consistent with your brand."],
+    ],
+  },
+  {
+    id: "web",
+    title: "Website Development & Management",
+    items: [
+      ["What types of websites does EBA build?", "We build corporate and company sites, portfolio and personal brand sites, campaign and event pages, and content or editorial sites. Each one is designed around your brand and what you want visitors to do."],
+      ["Does EBA design and develop the website?", "Yes, both. We handle the structure, design, copy and development, so you have one team responsible from the first idea to launch, and the site looks and sounds like your brand."],
+      ["Can you redesign an existing website?", "Yes. We review what's working and what isn't, then rebuild the design, content and structure so the site reflects your brand today. We can keep the pages and content that already perform well."],
+      ["Will I be able to update the website myself?", "Yes. We build sites so your team can update the everyday content, such as text, images and news, without needing a developer. We also walk your team through how it works, and we're available for bigger changes."],
+      ["Will my website work on mobile devices?", "Yes. Every site we build is responsive, meaning it adapts to phones, tablets and desktops, and we test it across devices before launch."],
+      ["How long does it take to build a website?", "It depends on the size and complexity of the site. A simple site takes less time than one with many pages, custom features or an online store. We'll give you a clear timeline once we understand your needs, and we'll keep you updated as the work progresses."],
+      ["Can you build an online store?", "Yes. We can build an online store with product pages, secure checkout and payment options, designed to match your brand."],
+      ["Will people be able to find my website on Google?", "We build websites with search visibility in mind, including clear structure, fast loading, mobile-friendly design and well-written content. No one can guarantee a particular ranking, but a site built properly gives you the best foundation to be found."],
+    ],
+  },
 ];
