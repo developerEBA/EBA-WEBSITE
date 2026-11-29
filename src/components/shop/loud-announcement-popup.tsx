@@ -6,8 +6,8 @@ import { X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import "./loud-announcement-popup.css";
 
-const storageKey = "eba-loud-announcement-dismissals";
-const maxDismissals = 2;
+const storageKey = "eba-loud-announcement-dismissals-v2";
+const maxDismissals = 3;
 
 export default function LoudAnnouncementPopup() {
   const pathname = usePathname();
@@ -38,17 +38,17 @@ export default function LoudAnnouncementPopup() {
         <Dialog.Content className="loud-announcement-popup" aria-describedby="loud-announcement-description">
           <Dialog.Title className="sr-only">Sing with Loud 2.0</Dialog.Title>
           <Dialog.Description id="loud-announcement-description" className="sr-only">
-            Sing with Loud 2.0 this December 2026.
+            Sing with Loud 2.0 live in concert December 22 at 7 PM at The Podium, Lekki.
           </Dialog.Description>
           <Dialog.Close className="loud-announcement-close" aria-label="Close announcement popup">
             <span>Close</span><X size={17} aria-hidden="true" />
           </Dialog.Close>
           <img
             className="loud-announcement-image"
-            src="/images/shop/loud-december-2026.png"
-            alt="Sing with Loud 2.0 — This December 2026"
-            width={932}
-            height={1024}
+            src="/images/shop/loud-december-22-2026.jpg"
+            alt="Sing with Loud 2.0 live in concert December 22 at 7 PM at The Podium, Lekki."
+            width={2160}
+            height={2700}
           />
         </Dialog.Content>
       </Dialog.Portal>
