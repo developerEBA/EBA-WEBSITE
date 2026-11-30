@@ -1,0 +1,9 @@
+.kaline-event-popup{position:fixed;left:50%;top:calc(50% + 32px);z-index:360;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:10px;width:min(400px,calc(100vw - 32px),calc((100dvh - 100px)*.78));max-height:calc(100dvh - 100px);padding:8px;border:1px solid #ffffff65;border-radius:16px;background:#f2f2f0;box-shadow:0 20px 70px #071e1760;outline:none;animation:kaline-event-appear .25s ease-out both}
+@keyframes kaline-event-appear{from{opacity:0;transform:translate(-50%,-48%) scale(.98)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.kaline-event-close{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:6px;min-height:32px;padding:5px 9px;border:1px solid #ffffff65;border-radius:999px;background:#102d24;color:#fff;font:inherit;font-size:11px;cursor:pointer}
+.kaline-event-poster-link{display:block;width:100%;min-height:0;overflow:hidden;border-radius:9px;background:#111}
+.kaline-event-poster{display:block;width:100%;height:auto;max-height:calc(100dvh - 160px);object-fit:contain}
+.kaline-event-tickets{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:11px;border-radius:8px;background:#153c2e;color:#fff;font-size:13px;font-weight:600;text-decoration:none}
+.kaline-event-tickets:hover{background:#20573f}
+.kaline-event-popup button:focus-visible,.kaline-event-popup a:focus-visible{outline:3px solid #d6ad3b;outline-offset:3px}
+@media(max-width:520px){.kaline-event-popup{top:calc(50% + 26px);width:min(360px,calc(100vw - 28px),calc((100dvh - 88px)*.78));max-height:calc(100dvh - 88px);padding:6px;border-radius:12px}.kaline-event-poster-link{border-radius:7px}.kaline-event-poster{max-height:calc(100dvh - 142px)}.kaline-event-close{top:10px;right:10px;min-height:30px;padding:4px 8px}}

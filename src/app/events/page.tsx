@@ -16,6 +16,20 @@ export default function EventsPage() {
       <Entrance><span className="experience-eyebrow">A room is just the beginning.</span><h2>We bring people together.<br/><em>We make it mean something.</em></h2></Entrance>
       <Entrance delay={.1}><p>From the first invitation to the last conversation, we think about the whole experience. The idea, the people, the production and the story that carries on afterwards.</p></Entrance>
     </section>
+    <section className="upcoming-event experience-shell" aria-labelledby="upcoming-kaline-title">
+      <a className="upcoming-event-poster" href="https://kaline.cirquu.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeSQZSUciZy_AzgBE6ixRM2U8rdSsBWotApzvAnvRajQESuKN1TZO9G9q9FMg_aem_DBi21YiI_T2ewSN_JbuOFQto" target="_blank" rel="noopener noreferrer" aria-label="View Christmas with Kaliné tickets and event details">
+        <Image src="/images/events/kaline-christmas-2026.webp" alt="Christmas with Kaliné featuring the AfroSymphonic Orchestra, December 3, 2026 at Terra Kulture, Lagos. Doors 6 PM, show 7 PM. Tickets from ₦50,000." fill sizes="(max-width: 760px) 90vw, 42vw" style={{ objectFit: "contain" }} />
+      </a>
+      <div className="upcoming-event-copy">
+        <span className="upcoming-event-label">UP NEXT · LIVE MUSIC</span>
+        <h2 id="upcoming-kaline-title">Christmas with <em>Kaliné</em></h2>
+        <p>Kaliné performs with the AfroSymphonic Orchestra for a festive live show in Lagos.</p>
+        <div className="upcoming-event-facts"><span><CalendarDays size={17}/>December 3, 2026 · Doors 6 PM · Show 7 PM</span><span><MapPin size={17}/>Terra Kulture, Lagos</span></div>
+        <p className="upcoming-event-ticket-prices">Classic ₦50,000 · Premium ₦75,000 · Elite ₦100,000</p>
+        <a className="upcoming-event-link" href="https://kaline.cirquu.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeSQZSUciZy_AzgBE6ixRM2U8rdSsBWotApzvAnvRajQESuKN1TZO9G9q9FMg_aem_DBi21YiI_T2ewSN_JbuOFQto" target="_blank" rel="noopener noreferrer">Tickets &amp; event details <ArrowUpRight size={17}/></a>
+        <small>Tickets and event information provided by Kaliné’s ticketing page.</small>
+      </div>
+    </section>
     <section className="upcoming-event experience-shell" aria-labelledby="upcoming-event-title">
       <a className="upcoming-event-poster" href="https://juniorprefect.com/luc-swl" target="_blank" rel="noopener noreferrer" aria-label="View Sing With Loud 2.0 tickets on Junior Prefect">
         <Image src="/images/shop/loud-december-22-2026.jpg" alt="Sing With Loud 2.0 live in concert, December 22, 2026" fill sizes="(max-width: 760px) 90vw, 42vw" style={{ objectFit: "contain" }} />
