@@ -105,7 +105,7 @@
 .global-footprint .footprint-voices{margin:4px 0;}
 .global-footprint .footprint-voices img{width:24px;height:24px;}
 .global-footprint .footprint-quote blockquote{font-size:9px;margin-bottom:3px;}
-.global-footprint-layout{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);max-width:900px;gap:18px;margin:8px auto 0;align-items:center;}
+.global-footprint-layout{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);max-width:1100px;gap:24px;margin:8px auto 0;align-items:center;}
 .global-map-panel{height:172px;min-height:0;padding:25px 8px 5px;justify-content:center;}
 .global-map-label{position:absolute;top:9px;left:10px;font-size:8px;}
 .global-map-controls{top:6px;right:8px;}
