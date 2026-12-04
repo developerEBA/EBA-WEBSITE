@@ -3,7 +3,7 @@ import { eventStories, type EventStory } from "@/lib/event-content";
 // Presentation uses photographs only where a dedicated event gallery exists.
 // Older listings retain their supplied artwork and original date labels.
 const presentation: Record<string, { title: string; group: string; partnership?: boolean; photo?: string; alt?: string; startDate?: string }> = {
-  "christmas-with-kaline": { title: "Christmas with Kaliné. An evening in harmony.", group: "Talentiville", startDate: "2026-12-03" },
+  "christmas-with-kaline": { title: "Christmas with Kaliné. An evening in harmony.", group: "Kaliné", startDate: "2026-12-03" },
   "omodaadaa-back-to-school": { title: "Omodaadaa Foundation. A brighter start for every child.", group: "Omodaadaa", photo: "/images/events/omodaadaa/moment-01-optimized.webp", alt: "Pupils and community members at Omodaadaa Foundation’s back-to-school outreach" },
   "sing-with-loud-2-0": { title: "Sing With Loud 2.0. December in harmony.", group: "Talentiville", startDate: "2026-12-22" },
   "swing-for-autism": { title: "Swing for Autism. A purpose in play.", group: "Play With Stephen", partnership: true, photo: "/images/events/play-with-stephen/golf-swing.webp", alt: "A golfer takes a swing at a Play With Stephen event", startDate: "2026-08-21" },

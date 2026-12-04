@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, Search, X } from "lucide-react";
 import { presentedEvents } from "@/lib/event-presentation";
 import { ExperienceCard } from "@/components/events/experience-card";
-const groups = ["All experiences", "Play With Stephen", "Falz", "communiTEEbyeba", "Omodaadaa", "Talentiville"];
+const groups = ["All experiences", "Play With Stephen", "Falz", "communiTEEbyeba", "Omodaadaa", "Talentiville", "Kaliné"];
 export function ExperienceCollection({ all = false }: { all?: boolean }) {
   const [group,setGroup] = useState("All experiences");
   const [query,setQuery] = useState("");
