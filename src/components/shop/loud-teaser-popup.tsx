@@ -48,6 +48,7 @@ export default function LoudTeaserPopup() {
   function dismiss() {
     dismissals.current += 1;
     try { sessionStorage.setItem(storageKey, String(dismissals.current)); } catch {}
+    window.dispatchEvent(new Event("eba-loud-teaser-dismissed"));
     setOpen(false);
   }
 

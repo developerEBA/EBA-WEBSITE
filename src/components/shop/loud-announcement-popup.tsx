@@ -14,6 +14,8 @@ export default function LoudAnnouncementPopup() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [afterKaline, setAfterKaline] = useState(false);
+  const [waitingForVideo, setWaitingForVideo] = useState(false);
+  const [nextDelay, setNextDelay] = useState(8000);
   const dismissals = useRef(0);
   const excluded = /^\/(shop|editorial)(\/|$)/.test(pathname);
 
@@ -25,15 +27,32 @@ export default function LoudAnnouncementPopup() {
   }, []);
 
   useEffect(() => {
-    if (excluded || open || !afterKaline) return;
+    const waitForVideo = () => setWaitingForVideo(true);
+    const resumeAfterVideo = () => {
+      setNextDelay(15_000);
+      setWaitingForVideo(false);
+    };
+    window.addEventListener("eba-loud-poster-dismissed", waitForVideo);
+    window.addEventListener("eba-loud-teaser-dismissed", resumeAfterVideo);
+    return () => {
+      window.removeEventListener("eba-loud-poster-dismissed", waitForVideo);
+      window.removeEventListener("eba-loud-teaser-dismissed", resumeAfterVideo);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (excluded || open || !afterKaline || waitingForVideo) return;
     try {
       const saved = Number(sessionStorage.getItem(storageKey));
       if (Number.isFinite(saved)) dismissals.current = Math.max(dismissals.current, saved);
     } catch { /* Keep the count in memory if storage is unavailable. */ }
     if (dismissals.current >= maxDismissals) return;
-    const timer = window.setTimeout(() => setOpen(true), 8000);
+    const timer = window.setTimeout(() => {
+      setOpen(true);
+      setNextDelay(8000);
+    }, nextDelay);
     return () => window.clearTimeout(timer);
-  }, [afterKaline, excluded, open]);
+  }, [afterKaline, excluded, nextDelay, open, waitingForVideo]);
 
   function dismiss() {
     dismissals.current += 1;

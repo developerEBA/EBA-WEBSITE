@@ -52,6 +52,16 @@ export type EventStory = {
 // Event artwork is independent of the shared hero slideshow. Replace image paths here anytime.
 export const eventStories: EventStory[] = [
   {
+    id: "christmas-with-kaline",
+    title: "Christmas with Kaliné",
+    category: "Live Music / Culture",
+    location: "Terra Kulture, Lagos",
+    date: "December 3, 2026 · Doors 6 PM · Show 7 PM",
+    image: "/images/events/kaline-christmas-2026.webp",
+    poster: "culture",
+    summary: "Kaliné joined the AfroSymphonic Orchestra for a festive live music experience at Terra Kulture in Lagos.",
+  },
+  {
     id: "omodaadaa-back-to-school",
     title: "Omodaadaa Foundation Back-to-School Outreach",
     category: "Education / Community",
