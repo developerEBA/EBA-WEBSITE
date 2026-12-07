@@ -32,10 +32,18 @@ export default function LoudAnnouncementPopup() {
       if (Number.isFinite(saved)) dismissals.current = Math.max(dismissals.current, saved);
     } catch { /* Keep the count in memory if storage is unavailable. */ }
     if (dismissals.current >= maxDismissals) return;
+    const flyerWarmup = window.setTimeout(() => {
+      const flyer = new window.Image();
+      flyer.decoding = "async";
+      flyer.src = "/images/shop/loud-december-22-2026.webp";
+    }, Math.max(0, nextDelay - 4_000));
     const timer = window.setTimeout(() => {
       setOpen(true);
     }, nextDelay);
-    return () => window.clearTimeout(timer);
+    return () => {
+      window.clearTimeout(flyerWarmup);
+      window.clearTimeout(timer);
+    };
   }, [afterKaline, excluded, nextDelay, open]);
 
   function dismiss() {
@@ -58,10 +66,10 @@ export default function LoudAnnouncementPopup() {
           </Dialog.Close>
           <img
             className="loud-announcement-image"
-            src="/images/shop/loud-december-22-2026.jpg"
+            src="/images/shop/loud-december-22-2026.webp"
             alt="Sing with Loud 2.0 live in concert December 22 at 7 PM at The Podium, Lekki."
-            width={2160}
-            height={2700}
+            width={1200}
+            height={1500}
           />
         </Dialog.Content>
       </Dialog.Portal>
