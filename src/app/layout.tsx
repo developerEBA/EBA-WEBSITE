@@ -6,7 +6,6 @@ import Footer from "@/components/footer";
 import SiteHeader from "@/components/site-header";
 import MerchPopup from "@/components/shop/merch-popup";
 import LoudAnnouncementPopup from "@/components/shop/loud-announcement-popup";
-import LoudTeaserPopup from "@/components/shop/loud-teaser-popup";
 import { WinterEffects } from "@/components/winter-effects";
 const dmSans = localFont({ src: "../../public/fonts/dm-sans-variable.woff2", variable: "--font-dm-sans", display: "swap", weight: "100 1000" });
 const playfairDisplay = localFont({ src: [{ path: "../../public/fonts/playfair-display-regular.ttf", weight: "400" }, { path: "../../public/fonts/playfair-display-medium.ttf", weight: "500" }, { path: "../../public/fonts/playfair-display-semibold.ttf", weight: "600" }], variable: "--font-playfair", display: "swap" });
@@ -23,7 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={`h-full antialiased ${dmSans.variable} ${playfairDisplay.variable} ${yellowtail.variable}`}
     >
-      <body id="site-top" className="min-h-full flex flex-col"><SiteHeader />{children}<Footer /><MerchPopup /><LoudAnnouncementPopup /><LoudTeaserPopup /><WinterEffects /></body>
+      <body id="site-top" className="min-h-full flex flex-col"><SiteHeader />{children}<Footer /><MerchPopup /><LoudAnnouncementPopup /><WinterEffects /></body>
     </html>
   );
 }
