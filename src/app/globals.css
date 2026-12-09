@@ -517,6 +517,41 @@ html { scroll-padding-top:125px; }
  .founder-story > .pill { margin-top:0; }
 }
 
+/* Keep the home hero within one visible viewport, including on short phones. */
+.hero { height:100vh;height:100svh;min-height:0; }
+.hero-content { padding-top:clamp(132px,18svh,170px);padding-bottom:28px; }
+.hero h1 { font-size:clamp(40px,4.5vw,64px);line-height:1.1; }
+.hero-content > p { max-width:570px;margin-top:14px;font-size:clamp(14px,1.3vw,17px);line-height:1.6; }
+.hero-buttons { margin-top:19px; }
+.stats { margin-top:22px; }
+@media(max-width:1100px) {
+ .hero-content { padding-top:clamp(125px,17svh,155px); }
+ .hero h1 { font-size:clamp(38px,5vw,54px); }
+}
+@media(max-width:760px) {
+ .hero-content { padding:clamp(112px,16svh,140px) 22px 48px; }
+ .hero h1 { font-size:clamp(31px,7.2vw,46px);line-height:1.08; }
+ .hero-content > p { max-width:38ch;margin-top:12px;font-size:clamp(12px,3.5vw,14px);line-height:1.55; }
+ .hero-buttons { gap:9px;margin-top:15px; }
+ .stats { margin-top:17px; }
+ .stat { padding:4px 6px; }
+ .stat strong { font-size:22px; }
+ .stat > span:last-child { font-size:8px;line-height:1.3; }
+}
+@media(max-height:720px) {
+ .hero-content { padding-top:clamp(105px,15svh,132px);padding-bottom:22px; }
+ .hero h1 { font-size:clamp(36px,4.2vw,54px); }
+ .hero-content > p { margin-top:10px;line-height:1.48; }
+ .hero-buttons { margin-top:13px; }
+ .stats { margin-top:13px; }
+}
+@media(max-width:760px) and (max-height:720px) {
+ .hero-content { padding:105px 20px 38px; }
+ .hero h1 { font-size:clamp(29px,7vw,40px); }
+ .hero-content > p { max-width:36ch;font-size:12px; }
+ .stat strong { font-size:20px; }
+}
+
 
 /* Services split link and dropdown control. */
 .nav-dropdown-trigger{display:flex;align-items:center;gap:3px}
@@ -547,34 +582,28 @@ html { scroll-padding-top:125px; }
 .site-header::after{content:"";position:absolute;top:-3px;left:16%;right:16%;height:7px;border-top:2px solid rgba(255,255,255,.96);border-radius:50%;filter:drop-shadow(0 -1px 3px rgba(167,218,240,.8));pointer-events:none}
 @media(prefers-reduced-motion:reduce){.winter-snowfall,.winter-cursor-dust{display:none}}
 
-/* Compact editorial card for the four home page sectors. */
-.sectors-compact { padding-block:32px 38px; }
-.sector-feature-card { overflow:hidden; padding:20px 24px 0; border:1px solid #244f3e; border-radius:18px; background:#153d30; color:#f4f1e7; box-shadow:0 14px 34px #153d301c; }
-.sector-feature-meta { display:flex; align-items:center; justify-content:space-between; gap:12px; color:#e5c85e; font-size:9px; font-weight:600; letter-spacing:.14em; }
-.sector-feature-count { display:inline-flex; align-items:center; gap:7px; padding:5px 9px; border:1px solid #ffffff35; border-radius:999px; color:#f4f1e7; font-size:8px; }
-.sector-feature-count strong { color:#e5c85e; font-size:12px; letter-spacing:0; }
-.sector-feature-copy { display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:35px; padding:16px 0 20px; }
-.sector-feature-copy h2 { max-width:18ch; font-family:var(--font-playfair),Georgia,serif; font-size:clamp(25px,3vw,36px); font-weight:500; line-height:1.12; letter-spacing:-.5px; }
-.sector-feature-copy p { max-width:44ch; color:#d0d9cf; font-size:12px; line-height:1.65; }
-.sector-feature-links { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid #ffffff2b; }
-.sector-feature-links a { display:grid; grid-template-columns:22px minmax(0,1fr) 16px; align-items:center; gap:8px; min-width:0; min-height:58px; padding:10px 12px; border-right:1px solid #ffffff2b; color:#f4f1e7; font-size:11px; line-height:1.35; transition:background-color .2s,color .2s; }
-.sector-feature-links a:first-child { padding-left:0; }
-.sector-feature-links a:last-child { padding-right:0; border-right:0; }
-.sector-feature-links a:hover { color:#f2d86d; background:#ffffff08; }
-.sector-feature-links a:focus-visible { position:relative; z-index:1; outline:2px solid #f2d86d; outline-offset:-3px; }
-.sector-feature-number { color:#e5c85e; font-size:9px; }
-.sector-feature-links svg { justify-self:end; }
+/* Medium editorial sector collection with its original image cards and reveal motion. */
+.sectors-compact { padding-block:42px 48px; }
+.sectors-compact .sector-panel { padding:24px; border-radius:22px; }
+.sector-panel-meta { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.sector-panel-meta .tiny-label { font-size:9px; }
+.sectors-compact .sector-title h3 { margin:8px 0 4px; font-size:clamp(27px,3vw,36px); line-height:1.15; letter-spacing:-.8px; }
+.sectors-compact .sector-panel > p { margin:0; font-size:12px; line-height:1.6; }
+.sectors-compact .sector-badge { padding:6px 10px; font-size:8px; }
+.sectors-compact .sector-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:18px; }
+.sectors-compact .sector-card { min-width:0; padding:16px; border-radius:16px; }
+.sectors-compact .sector-card-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; min-height:34px; }
+.sectors-compact .sector-card h4 { font-size:clamp(16px,1.7vw,21px); line-height:1.2; letter-spacing:-.4px; }
+.sectors-compact .sector-card a { flex:0 0 auto; padding:5px; }
+.sectors-compact .home-sector-art { aspect-ratio:2.65; border-radius:11px; }
 @media(max-width:760px) {
- .sectors-compact { padding-block:24px 28px; }
- .sector-feature-card { padding:15px 15px 0; border-radius:15px; }
- .sector-feature-copy { grid-template-columns:1fr; gap:8px; padding:14px 0 16px; }
- .sector-feature-copy h2 { max-width:24ch; font-size:25px; }
- .sector-feature-copy p { font-size:11px; }
- .sector-feature-links { grid-template-columns:repeat(2,minmax(0,1fr)); }
- .sector-feature-links a { min-height:52px; padding:9px 7px; font-size:10px; }
- .sector-feature-links a:first-child { padding-left:0; border-bottom:1px solid #ffffff2b; }
- .sector-feature-links a:nth-child(2) { border-right:0; border-bottom:1px solid #ffffff2b; }
- .sector-feature-links a:nth-child(3) { padding-left:0; }
+ .sectors-compact { padding-block:30px 34px; }
+ .sectors-compact .sector-panel { padding:17px; border-radius:17px; }
+ .sectors-compact .sector-title h3 { font-size:25px; }
+ .sectors-compact .sector-grid { grid-template-columns:1fr; gap:12px; margin-top:14px; }
+ .sectors-compact .sector-card { padding:14px; }
+ .sectors-compact .sector-card h4 { font-size:18px; }
+ .sectors-compact .home-sector-art { aspect-ratio:2.4; }
 }
 
 /* Medium-height homepage process section. */
