@@ -665,3 +665,16 @@ html { scroll-padding-top:125px; }
  .sectors-compact .sector-card-heading { min-height:34px; }
  .sectors-compact .home-sector-art { aspect-ratio:2.1; }
 }
+
+/* Center the homepage hero message on the right side of the frame. */
+.hero { display:grid;align-items:center; }
+.hero-shade { background:linear-gradient(270deg,rgba(12,25,19,.64),rgba(12,25,19,.3) 48%,rgba(12,25,19,.06) 82%); }
+.hero-content { width:min(760px,54%);max-width:760px;margin-left:auto;margin-right:5%;padding:110px 0 24px;text-align:center; }
+.hero-content>p { margin-inline:auto; }
+.hero-buttons { justify-content:center; }
+.hero-signature { right:auto;left:5%; }
+@media(max-width:760px) {
+ .hero-shade { background:linear-gradient(90deg,rgba(12,25,19,.62),rgba(12,25,19,.3)),linear-gradient(0deg,rgba(12,25,19,.55),transparent 75%); }
+ .hero-content { width:100%;max-width:560px;margin-inline:auto;padding:105px 22px 45px; }
+ .hero-signature { left:24px;right:auto; }
+}
