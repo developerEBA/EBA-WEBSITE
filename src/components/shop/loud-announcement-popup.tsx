@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Dialog } from "radix-ui";
 import { X } from "lucide-react";
 import { usePathname } from "next/navigation";
-import { isKalinePopupScheduled } from "@/lib/event-popup-schedule";
+import { isSingWithLoudPopupScheduled } from "@/lib/event-schedule";
 import "./loud-announcement-popup.css";
 
 const storageKey = "eba-loud-announcement-dismissals-v2";
@@ -13,20 +13,24 @@ const maxDismissals = 3;
 export default function LoudAnnouncementPopup() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const [afterKaline, setAfterKaline] = useState(false);
+  const [scheduled, setScheduled] = useState(false);
   const [nextDelay, setNextDelay] = useState(8000);
   const dismissals = useRef(0);
   const excluded = /^\/(shop|editorial)(\/|$)/.test(pathname);
 
   useEffect(() => {
-    const updateSchedule = () => setAfterKaline(!isKalinePopupScheduled());
+    const updateSchedule = () => {
+      const active = isSingWithLoudPopupScheduled();
+      setScheduled(active);
+      if (!active) setOpen(false);
+    };
     updateSchedule();
     const scheduleCheck = window.setInterval(updateSchedule, 30_000);
     return () => window.clearInterval(scheduleCheck);
   }, []);
 
   useEffect(() => {
-    if (excluded || open || !afterKaline) return;
+    if (excluded || open || !scheduled) return;
     try {
       const saved = Number(sessionStorage.getItem(storageKey));
       if (Number.isFinite(saved)) dismissals.current = Math.max(dismissals.current, saved);
@@ -44,7 +48,7 @@ export default function LoudAnnouncementPopup() {
       window.clearTimeout(flyerWarmup);
       window.clearTimeout(timer);
     };
-  }, [afterKaline, excluded, nextDelay, open]);
+  }, [excluded, nextDelay, open, scheduled]);
 
   function dismiss() {
     dismissals.current += 1;

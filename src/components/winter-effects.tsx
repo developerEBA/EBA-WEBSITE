@@ -3,13 +3,13 @@
 import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 
-const snowflakes = Array.from({ length: 24 }, (_, index) => ({
+const snowflakes = Array.from({ length: 60 }, (_, index) => ({
   left: `${(index * 37) % 100}%`,
-  animationDuration: `${15 + (index * 7) % 13}s`,
+  animationDuration: `${12 + (index * 7) % 13}s`,
   animationDelay: `${-((index * 11) % 25)}s`,
-  opacity: 0.34 + ((index * 13) % 45) / 100,
+  opacity: 0.45 + ((index * 13) % 50) / 100,
   "--snow-drift": `${(index * 19) % 120 - 60}px`,
-  "--snow-size": `${7 + (index * 5) % 7}px`,
+  "--snow-size": `${6 + (index * 5) % 7}px`,
 } as CSSProperties));
 
 export function WinterEffects() {
