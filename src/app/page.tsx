@@ -8,7 +8,7 @@ import { serviceDetails } from "@/lib/services";
 import { PortfolioMap } from "@/components/portfolio-map";
 import { AboutVideo } from "@/components/about-video";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { Entrance, SectorCard, HeroVideo, TypedHeadline, Counters, Reveal } from "@/components/home-interactions";
+import { Entrance, SectorCard, Counters, Reveal } from "@/components/home-interactions";
 
 const sectors = [
   { slug: "impact-and-development", title: "Impact & Development" },
@@ -34,7 +34,21 @@ function HomeSectorArtwork({ slug }: { slug: SectorSlug }) {
 }
 export default function Home() {
   return <main id="home">
-    <section className="hero"><HeroVideo src="/videos/the-bouncer-6.mp4"/><div className="hero-shade"/><div className="hero-content"><h1>Great Brands<br/>Don’t Just Exist.<br/><TypedHeadline/></h1><p>We turn ambitious ideas into compelling stories, meaningful connections, and unforgettable brand experiences. Through strategic PR, communications, and marketing, we help brands stand out, build influence, and stay relevant.</p><div className="hero-buttons"><ActionLink variant="yellow" href="/consultation" arrowSize={16}>Book a Consultation</ActionLink><ActionLink variant="outline-light" href="/case-studies" showArrow={false}>Explore Our Work</ActionLink></div><Counters/></div><span className="hero-signature">Visibility<br/>Credibility<br/>Impact</span></section>
+    <section className="hero hero-editorial">
+      <div className="hero-layout">
+        <div className="hero-copy">
+          <span className="hero-eyebrow">STRATEGY · STORY · IMPACT</span>
+          <h1>Great brands<br/>don’t just exist.<br/><em>They move people.</em></h1>
+          <p>We turn ambitious ideas into compelling stories, meaningful connections, and unforgettable brand experiences. Through strategic PR, communications, and marketing, we help brands stand out, build influence, and stay relevant.</p>
+          <div className="hero-buttons"><ActionLink variant="yellow" href="/consultation" arrowSize={16}>Book a Consultation</ActionLink><ActionLink variant="green" href="/case-studies" showArrow={false}>Explore Our Work</ActionLink></div>
+          <Counters/>
+        </div>
+        <div className="hero-visual">
+          <Image src="/images/story-hero.webp" alt="A Lagos brand launch brought to life through storytelling and experience" fill preload sizes="(max-width: 760px) 100vw, 48vw"/>
+          <div className="hero-visual-caption"><span>BRANDS, BROUGHT TO LIFE</span><span>LAGOS · AFRICA · EVERYWHERE</span></div>
+        </div>
+      </div>
+    </section>
     <Reveal className="about section-shell" ><div className="about-copy" id="about"><SectionHeading eyebrow="About EBA" eyebrowClassName="eyebrow">Visibility. Influence.<br/><span>Ecosystem Building.</span></SectionHeading><p className="handwritten">Visibility opens doors. Influence shapes possibilities.</p><p>At EBA, we believe great brands deserve more than just attention. Through strategic PR, compelling storytelling, creative marketing, and meaningful experiences, we help them build credibility, connect with the right audiences, strengthen their influence, and turn visibility into lasting impact and measurable growth.</p><ActionLink href="/about/our-story" variant="yellow" arrowSize={16}>Learn More About EBA</ActionLink></div><Entrance className="about-film-wrap" direction="right"><AboutVideo /></Entrance></Reveal>
     <section className="home-services" id="services"><div className="section-shell"><Reveal><SectionHeading eyebrow="What we do" eyebrowClassName="eyebrow">One partner. Six ways forward.</SectionHeading><p>Connected expertise. A clear direction for your brand.</p></Reveal><div className="home-service-grid">{serviceDetails.map((service,i)=><Entrance key={service.slug} delay={(i%3)*.06}><Link href={`/services/${service.slug}`}><span>0{i+1}</span><h3>{service.title}</h3><ArrowUpRight size={21}/></Link></Entrance>)}</div></div></section>
     <section className="sectors sectors-compact section-shell" id="sectors"><div className="sector-panel"><div className="sector-panel-meta"><span className="tiny-label">SECTOR COLLECTION</span><span className="sector-badge">4 SECTORS</span></div><div className="sector-title"><h3>Four sectors, one editorial approach.</h3></div><p>Stories that connect purpose, business and culture with the audiences that matter.</p><div className="sector-grid">{sectors.map((sector, index) => <SectorCard key={sector.slug} index={index}><div className="sector-card-heading"><h4>{sector.title}</h4><Link href={`/about/sectors/${sector.slug}`} aria-label={`Explore ${sector.title}`}><ArrowUpRight size={15}/></Link></div><HomeSectorArtwork slug={sector.slug as SectorSlug}/></SectorCard>)}</div></div></section>
