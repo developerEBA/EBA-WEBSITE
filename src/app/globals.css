@@ -162,8 +162,25 @@ p { line-height:1.6; }
 .hero-video { width:100%; height:100%; object-fit:cover; position:absolute; inset:0; filter:brightness(1.06) contrast(1.08) saturate(1.12); }
 .hero-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(12,25,19,.42),rgba(12,25,19,.12) 56%,transparent 78%); }
 .site-header { position:absolute; z-index:10; top:35px; left:7%; right:7%; height:76px; padding:10px 28px; border-radius:100px; display:flex; align-items:center; gap:25px; color:var(--eba-green); background:#f7f5edeb; backdrop-filter:blur(16px); box-shadow:0 8px 25px #13281a15; }
-.logo { font-size:47px; letter-spacing:-4px; line-height:1; font-weight:800; color:#101b13; }
-.logo span { color:#FFC107; }
+.site-header > :not(.nav-christmas-decoration) { position:relative; z-index:4; }
+.nav-christmas-decoration { position:absolute; z-index:1; inset:-10px; overflow:visible; pointer-events:none; }
+.nav-christmas-lights { object-fit:fill; animation:nav-lights-glow 4.8s ease-in-out infinite alternate; }
+.nav-christmas-santa { position:absolute; z-index:2; top:34px; right:-12px; width:clamp(34px,5vw,58px); height:auto; transform-origin:40% 5%; animation:nav-santa-swing 4.2s ease-in-out infinite; }
+.nav-christmas-bulbs { position:absolute; inset:0; }
+.nav-christmas-bulb { position:absolute; z-index:3; display:block; width:7px; height:7px; border:1px solid #fff9; border-radius:50%; animation:nav-bulb-twinkle 2.7s ease-in-out infinite alternate; }
+.nav-christmas-bulb.is-red { background:#ff3232; box-shadow:0 0 5px 2px #ff323270; }
+.nav-christmas-bulb.is-green { background:#32db64; box-shadow:0 0 5px 2px #32db6470; }
+.nav-christmas-bulb.is-blue { background:#348dff; box-shadow:0 0 5px 2px #348dff70; }
+.nav-christmas-bulb.is-yellow { background:#ffdb32; box-shadow:0 0 5px 2px #ffdb3270; }
+@keyframes nav-bulb-twinkle { from { opacity:.72; filter:brightness(.88); } to { opacity:1; filter:brightness(1.25); } }
+@keyframes nav-lights-glow { from { filter:brightness(.97) saturate(.98); } to { filter:brightness(1.04) saturate(1.06); } }
+@keyframes nav-santa-swing { 0%,100% { transform:rotate(-2deg); } 50% { transform:rotate(2deg); } }
+@media(prefers-reduced-motion:reduce) { .nav-christmas-lights,.nav-christmas-santa,.nav-christmas-bulb { animation:none; } }
+.logo { position:relative; display:inline-flex; align-items:baseline; font-size:47px; letter-spacing:-4px; line-height:1; font-weight:800; color:#101b13; }
+.logo-word { position:relative; }
+.logo-word > span:last-child { color:#FFC107; }
+.logo-e { position:relative; color:inherit; }
+.logo-christmas-hat { position:absolute; z-index:1; width:1.16em; height:auto; left:-.19em; top:-.61em; transform:rotate(-10deg); pointer-events:none; }
 .nav { margin-left:auto; display:flex; align-items:center; gap:26px; }
 .nav > a,.about-menu > button { font-size:12px; font-weight:500; white-space:nowrap; }
 .nav a:hover { color:#9b8107; }

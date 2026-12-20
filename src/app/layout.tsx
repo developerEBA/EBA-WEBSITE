@@ -11,6 +11,14 @@ const yellowtail = localFont({ src: "../../public/fonts/yellowtail.ttf", variabl
 export const metadata: Metadata = {
   title: "Eni Brand Architect | EBA",
   description: "Strategic communications and brand architecture.",
+  icons: {
+    icon: [
+      { url: "/favicons/eba-icon-christmas-16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicons/eba-icon-christmas-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicons/eba-icon-christmas-48.png", sizes: "48x48", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
