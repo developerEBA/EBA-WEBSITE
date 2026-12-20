@@ -1,4 +1,13 @@
-const singWithLoudLastDay = "2026-12-22";
+export const founderBirthdayPopupExpiryAt = Date.UTC(2026, 11, 21, 11, 0, 0);
+export const singWithLoudTransitionAt = Date.UTC(2026, 11, 22, 11, 0, 0);
+
+export function isSingWithLoudTransitionComplete(now = new Date()) {
+  return now.getTime() >= singWithLoudTransitionAt;
+}
+
+export function isFounderBirthdayPopupScheduled(now = new Date()) {
+  return now.getTime() < founderBirthdayPopupExpiryAt;
+}
 
 export function getLagosCalendarDate(now = new Date()) {
   const parts = new Intl.DateTimeFormat("en", {
@@ -16,5 +25,5 @@ export function isEventDateUpcoming(lastEventDay: string, now = new Date()) {
 }
 
 export function isSingWithLoudPopupScheduled(now = new Date()) {
-  return isEventDateUpcoming(singWithLoudLastDay, now);
+  return now.getTime() >= founderBirthdayPopupExpiryAt && !isSingWithLoudTransitionComplete(now);
 }

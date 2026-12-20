@@ -1,0 +1,6 @@
+.founder-birthday-overlay{position:fixed;inset:0;z-index:318;background:#071e17b8;backdrop-filter:blur(3px)}
+.founder-birthday-popup{position:fixed;z-index:319;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 56px);display:flex;flex-direction:column;align-items:flex-end;gap:8px;padding:8px;border:1px solid #ffffff60;border-radius:14px;background:#f7f3e8;box-shadow:0 20px 70px #071e1760;outline:none;overflow:auto}
+.founder-birthday-popup img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 112px);object-fit:contain;border-radius:7px}
+.founder-birthday-close{flex:none;display:flex;align-items:center;gap:6px;min-height:34px;padding:6px 10px;border:1px solid #133e3130;border-radius:999px;background:#fff;color:#133e31;font:inherit;font-size:11px;cursor:pointer;box-shadow:0 2px 12px #0002}
+.founder-birthday-popup button:focus-visible{outline:3px solid #d6ad3b;outline-offset:3px}
+@media(max-width:520px){.founder-birthday-popup{width:calc(100vw - 20px);max-height:calc(100dvh - 24px);padding:6px;gap:6px;border-radius:11px}.founder-birthday-popup img{max-height:calc(100dvh - 78px)}.founder-birthday-close{min-height:32px;padding:5px 9px}}

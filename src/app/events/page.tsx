@@ -7,13 +7,13 @@ import EventHero from "@/components/event-hero";
 import { ExperienceCollection } from "@/components/events/experience-collection";
 import { ExperienceGallery } from "@/components/events/experience-gallery";
 import { Entrance } from "@/components/shared/motion";
-import { isEventDateUpcoming } from "@/lib/event-schedule";
+import { isSingWithLoudPopupScheduled } from "@/lib/event-schedule";
 import "./events.css";
 import "./events-refresh.css";
 export const metadata: Metadata = { title: "Events & Experiences | Eni Brand Architect", description: "Explore EBA events, community gatherings and purpose-led experiences. Strategy, production and communications that bring people together." };
 export default async function EventsPage() {
   await connection();
-  const singWithLoudUpcoming = isEventDateUpcoming("2026-12-22");
+  const singWithLoudUpcoming = isSingWithLoudPopupScheduled();
   return <main className="events-page events-refresh" id="events-top">
     <EventHero />
     <section className="experience-intro experience-shell">

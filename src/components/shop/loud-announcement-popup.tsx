@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Dialog } from "radix-ui";
 import { X } from "lucide-react";
 import { usePathname } from "next/navigation";
-import { isSingWithLoudPopupScheduled } from "@/lib/event-schedule";
+import { founderBirthdayPopupExpiryAt, isSingWithLoudPopupScheduled, singWithLoudTransitionAt } from "@/lib/event-schedule";
 import "./loud-announcement-popup.css";
 
 const storageKey = "eba-loud-announcement-dismissals-v2";
@@ -19,14 +19,27 @@ export default function LoudAnnouncementPopup() {
   const excluded = /^\/(shop|editorial)(\/|$)/.test(pathname);
 
   useEffect(() => {
+    let scheduleCheck = 0;
+    const scheduleNextChange = () => {
+      window.clearTimeout(scheduleCheck);
+      const now = Date.now();
+      const nextChange = now < founderBirthdayPopupExpiryAt ? founderBirthdayPopupExpiryAt : singWithLoudTransitionAt;
+      if (nextChange > now) scheduleCheck = window.setTimeout(updateSchedule, nextChange - now);
+    };
     const updateSchedule = () => {
       const active = isSingWithLoudPopupScheduled();
       setScheduled(active);
       if (!active) setOpen(false);
+      scheduleNextChange();
     };
     updateSchedule();
-    const scheduleCheck = window.setInterval(updateSchedule, 30_000);
-    return () => window.clearInterval(scheduleCheck);
+    window.addEventListener("focus", updateSchedule);
+    document.addEventListener("visibilitychange", updateSchedule);
+    return () => {
+      window.clearTimeout(scheduleCheck);
+      window.removeEventListener("focus", updateSchedule);
+      document.removeEventListener("visibilitychange", updateSchedule);
+    };
   }, []);
 
   useEffect(() => {

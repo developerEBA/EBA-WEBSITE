@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 
 const MerchPopup = dynamic(() => import("@/components/shop/merch-popup"), { ssr: false });
+const FounderBirthdayPopup = dynamic(() => import("@/components/shop/founder-birthday-popup"), { ssr: false });
 const LoudAnnouncementPopup = dynamic(() => import("@/components/shop/loud-announcement-popup"), { ssr: false });
 const WinterEffects = dynamic(
   () => import("@/components/winter-effects").then((module) => module.WinterEffects),
@@ -20,6 +21,7 @@ export function SiteExtras() {
 
   return <>
     <MerchPopup />
+    <FounderBirthdayPopup />
     <LoudAnnouncementPopup />
     <WinterEffects />
   </>;
