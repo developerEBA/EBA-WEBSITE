@@ -165,6 +165,7 @@ p { line-height:1.6; }
 .site-header > * { position:relative; z-index:4; }
 .logo { position:relative; display:inline-flex; align-items:baseline; font-size:47px; letter-spacing:-4px; line-height:1; font-weight:800; color:#101b13; }
 .logo-image { display:block; width:2.45em; height:auto; }
+.logo-word > span { color:#FFC107; }
 .nav { margin-left:auto; display:flex; align-items:center; gap:26px; }
 .nav > a,.about-menu > button { font-size:12px; font-weight:500; white-space:nowrap; }
 .nav a:hover { color:#9b8107; }

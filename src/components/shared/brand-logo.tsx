@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { ComponentProps } from "react";
+import { CHRISTMAS_DECORATIONS_ENABLED } from "@/lib/christmas-config";
 
 type BrandLogoProps = Omit<ComponentProps<typeof Link>, "href" | "children">;
 
@@ -16,5 +17,5 @@ export function BrandLogo({ className = "", onClick, ...props }: BrandLogoProps)
     clickSound.volume = 0.45;
     clickSound.currentTime = 0;
     void clickSound.play().catch(() => {});
-  }}><Image className="logo-image" src="/images/eba-logo-festive.png" alt="EBA" width={1931} height={814} priority /></Link>;
+  }}>{CHRISTMAS_DECORATIONS_ENABLED ? <Image className="logo-image" src="/images/eba-logo-festive.png" alt="EBA" width={1931} height={814} priority /> : <span className="logo-word">eba<span>.</span></span>}</Link>;
 }
