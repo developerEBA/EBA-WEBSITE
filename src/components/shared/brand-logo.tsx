@@ -17,5 +17,5 @@ export function BrandLogo({ className = "", onClick, ...props }: BrandLogoProps)
     clickSound.volume = 0.45;
     clickSound.currentTime = 0;
     void clickSound.play().catch(() => {});
-  }}>{CHRISTMAS_DECORATIONS_ENABLED ? <Image className="logo-image" src="/images/eba-logo-festive.png" alt="EBA" width={1931} height={814} priority /> : <span className="logo-word">eba<span>.</span></span>}</Link>;
+  }}>{CHRISTMAS_DECORATIONS_ENABLED ? <Image className="logo-image" src="/images/eba-logo-festive.webp" alt="EBA" width={600} height={253} sizes="(max-width: 600px) 100px, 160px" priority unoptimized /> : <span className="logo-word">eba<span>.</span></span>}</Link>;
 }
