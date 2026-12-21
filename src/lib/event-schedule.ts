@@ -1,4 +1,5 @@
-export const founderBirthdayPopupExpiryAt = Date.UTC(2026, 11, 21, 11, 0, 0);
+// Keep the founder birthday popup active through midnight at the end of Dec 21 in Lagos (UTC+1).
+export const founderBirthdayPopupExpiryAt = Date.UTC(2026, 11, 21, 23, 0, 0);
 export const singWithLoudTransitionAt = Date.UTC(2026, 11, 22, 11, 0, 0);
 
 export function isSingWithLoudTransitionComplete(now = new Date()) {
