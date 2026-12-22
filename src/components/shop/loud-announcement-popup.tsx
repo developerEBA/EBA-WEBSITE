@@ -3,11 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Dialog } from "radix-ui";
 import { X } from "lucide-react";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { founderBirthdayPopupExpiryAt, isSingWithLoudPopupScheduled, singWithLoudTransitionAt } from "@/lib/event-schedule";
+import { isSingWithLoudPopupScheduled, singWithLoudStartAt, singWithLoudTransitionAt } from "@/lib/event-schedule";
 import "./loud-announcement-popup.css";
 
-const storageKey = "eba-loud-announcement-dismissals-v2";
+const storageKey = "eba-loud-announcement-dismissals-v4";
 const maxDismissals = 3;
 
 export default function LoudAnnouncementPopup() {
@@ -23,7 +24,7 @@ export default function LoudAnnouncementPopup() {
     const scheduleNextChange = () => {
       window.clearTimeout(scheduleCheck);
       const now = Date.now();
-      const nextChange = now < founderBirthdayPopupExpiryAt ? founderBirthdayPopupExpiryAt : singWithLoudTransitionAt;
+      const nextChange = now < singWithLoudStartAt ? singWithLoudStartAt : singWithLoudTransitionAt;
       if (nextChange > now) scheduleCheck = window.setTimeout(updateSchedule, nextChange - now);
     };
     const updateSchedule = () => {
@@ -71,18 +72,20 @@ export default function LoudAnnouncementPopup() {
   }
 
   return (
-    <Dialog.Root modal={false} open={open && !excluded} onOpenChange={(nextOpen) => { if (!nextOpen && open) dismiss(); }}>
+    <Dialog.Root modal={false} open={open && !excluded} onOpenChange={(nextOpen) => { if (nextOpen) setOpen(true); }}>
       <Dialog.Portal>
-        <Dialog.Content className="loud-announcement-popup" aria-describedby="loud-announcement-description">
+        <Dialog.Content className="loud-announcement-popup" aria-describedby="loud-announcement-description" onEscapeKeyDown={dismiss}>
           <Dialog.Title className="sr-only">Sing with Loud 2.0</Dialog.Title>
           <Dialog.Description id="loud-announcement-description" className="sr-only">
             Sing with Loud 2.0 live in concert December 22 at 7 PM at The Podium, Lekki.
           </Dialog.Description>
-          <Dialog.Close className="loud-announcement-close" aria-label="Close announcement popup">
+          <button type="button" className="loud-announcement-close" aria-label="Close announcement popup" onClick={dismiss}>
             <span>Close</span><X size={17} aria-hidden="true" />
-          </Dialog.Close>
-          <img
+          </button>
+          <Image
             className="loud-announcement-image"
+            unoptimized
+            priority
             src="/images/shop/loud-december-22-2026.webp"
             alt="Sing with Loud 2.0 live in concert December 22 at 7 PM at The Podium, Lekki."
             width={1200}
