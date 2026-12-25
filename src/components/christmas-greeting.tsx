@@ -4,10 +4,13 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { usePathname } from "next/navigation";
 import { Dialog } from "radix-ui";
 import { Heart, X } from "lucide-react";
-import { isChristmasGreetingActive } from "@/lib/christmas-greeting";
+import {
+  canShowChristmasGreeting, christmasGreetingEndsAt, christmasGreetingMaxAppearances,
+  christmasGreetingSessionKey, deferChristmasGreeting, isChristmasGreetingActive,
+  readChristmasGreetingSession, recordChristmasGreetingAppearance, type ChristmasGreetingSession,
+} from "@/lib/christmas-greeting";
 import "./christmas-greeting.css";
 
-const storageKey = "eba-christmas-greeting-dismissed-2026";
 const artworkUrls = ["/images/eba-christmas-card.webp", "/images/eba-christmas-inside.webp"];
 const flakes = Array.from({ length: 10 }, (_, i) => ({
   left: `${(i * 37 + 4) % 100}%`,
@@ -25,44 +28,71 @@ export default function ChristmasGreeting() {
   const pathname = usePathname();
   const [visible, setVisible] = useState(false);
   const [opened, setOpened] = useState(false);
-  const dismissed = useRef(false);
+  const sessionRef = useRef<ChristmasGreetingSession | null>(null);
+  const artworkPromise = useRef<Promise<unknown> | null>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const openButton = useRef<HTMLButtonElement>(null);
   const excluded = /^\/editorial(\/|$)/.test(pathname);
 
   useEffect(() => {
-    if (excluded || dismissed.current || !isChristmasGreetingActive()) return;
-    try { if (sessionStorage.getItem(storageKey)) return; } catch { /* memory fallback */ }
+    if (excluded || visible || !isChristmasGreetingActive()) return;
+    if (!sessionRef.current) {
+      let raw: string | null = null;
+      try { raw = sessionStorage.getItem(christmasGreetingSessionKey); } catch { /* memory fallback */ }
+      sessionRef.current = readChristmasGreetingSession(raw);
+    }
+    const session = sessionRef.current;
+    if (session.shown >= christmasGreetingMaxAppearances || session.nextAt >= christmasGreetingEndsAt) return;
+
     let cancelled = false;
-    let delayElapsed = false;
+    let committed = false;
     let artworkReady = false;
-    const reveal = () => {
-      if (!cancelled && delayElapsed && artworkReady && isChristmasGreetingActive() && !dismissed.current) {
-        setVisible(true);
+    let timer = 0;
+    function schedule() {
+      window.clearTimeout(timer);
+      if (cancelled || committed || document.hidden || !isChristmasGreetingActive()) return;
+      const now = Date.now();
+      if (session.nextAt > now) {
+        timer = window.setTimeout(schedule, session.nextAt - now);
+        return;
       }
-    };
-    // Fetch after hydration at low priority, and let the actual image decode
-    // finish before showing the card. A timeout still allows the paper fallback.
-    const artwork = artworkUrls.map(url => {
+      if (!artworkReady || !canShowChristmasGreeting(session, now)) return;
+      committed = true;
+      const next = recordChristmasGreetingAppearance(session, now);
+      sessionRef.current = next;
+      try { sessionStorage.setItem(christmasGreetingSessionKey, JSON.stringify(next)); } catch { /* memory fallback */ }
+      setOpened(false);
+      setVisible(true);
+    }
+
+    // Decode once per component and keep the lightweight artwork cached
+    // between appearances. Do not delay the initial page load.
+    artworkPromise.current ??= Promise.allSettled(artworkUrls.map(url => {
       const art = new window.Image();
       art.fetchPriority = "low";
       art.decoding = "async";
       art.src = url;
       return art.decode();
-    });
-    void Promise.allSettled(artwork).then(() => { artworkReady = true; reveal(); });
-    const timer = window.setTimeout(() => { delayElapsed = true; reveal(); }, 1800);
-    const fallback = window.setTimeout(() => { artworkReady = true; reveal(); }, 5000);
+    }));
+    void artworkPromise.current.then(() => { artworkReady = true; schedule(); });
+    const fallback = window.setTimeout(() => { artworkReady = true; schedule(); }, 5000);
+    document.addEventListener("visibilitychange", schedule);
+    window.addEventListener("focus", schedule);
+    timer = window.setTimeout(schedule, Math.max(0, session.nextAt - Date.now()));
     return () => {
       cancelled = true;
       window.clearTimeout(timer);
       window.clearTimeout(fallback);
+      document.removeEventListener("visibilitychange", schedule);
+      window.removeEventListener("focus", schedule);
     };
-  }, [excluded]);
+  }, [excluded, visible]);
 
   function dismiss() {
-    dismissed.current = true;
-    try { sessionStorage.setItem(storageKey, "1"); } catch { /* memory fallback */ }
+    if (!visible || !sessionRef.current) return;
+    const next = deferChristmasGreeting(sessionRef.current);
+    sessionRef.current = next;
+    try { sessionStorage.setItem(christmasGreetingSessionKey, JSON.stringify(next)); } catch { /* memory fallback */ }
     setVisible(false);
   }
 
