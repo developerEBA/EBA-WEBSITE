@@ -13,7 +13,7 @@ export function AboutVideo() {
     let sourceAttached = false;
     const syncPlayback = () => {
       if (inView && !document.hidden) {
-        // Defer the 29 MB film until its section is actually on screen.
+        // Defer the compressed, muted web version until its section is on screen.
         if (!sourceAttached) {
           const source = video.querySelector("source[data-src]");
           if (source instanceof HTMLSourceElement) {
@@ -47,7 +47,7 @@ export function AboutVideo() {
     <figure className="about-film">
       <div className="about-film-player">
         <video ref={videoRef} muted loop playsInline preload="none" aria-label="EBA anniversary film">
-          <source data-src="/videos/eba-anniversary.mp4" type="video/mp4" />
+          <source data-src="/videos/eba-anniversary-optimized.mp4" type="video/mp4" />
           Your browser does not support video playback.
         </video>
       </div>

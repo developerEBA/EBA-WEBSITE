@@ -7,8 +7,8 @@ import SiteHeader from "@/components/site-header";
 import { SiteExtras } from "@/components/site-extras";
 import { CHRISTMAS_DECORATIONS_ENABLED } from "@/lib/christmas-config";
 const dmSans = localFont({ src: "../../public/fonts/dm-sans-variable.woff2", variable: "--font-dm-sans", display: "swap", weight: "100 1000" });
-const playfairDisplay = localFont({ src: [{ path: "../../public/fonts/playfair-display-regular.ttf", weight: "400" }, { path: "../../public/fonts/playfair-display-medium.ttf", weight: "500" }, { path: "../../public/fonts/playfair-display-semibold.ttf", weight: "600" }], variable: "--font-playfair", display: "swap" });
-const yellowtail = localFont({ src: "../../public/fonts/yellowtail.ttf", variable: "--font-yellowtail", display: "swap", weight: "400" });
+const playfairDisplay = localFont({ src: [{ path: "../../public/fonts/playfair-display-regular.woff2", weight: "400" }, { path: "../../public/fonts/playfair-display-medium.woff2", weight: "500" }, { path: "../../public/fonts/playfair-display-semibold.woff2", weight: "600" }], variable: "--font-playfair", display: "swap" });
+const yellowtail = localFont({ src: "../../public/fonts/yellowtail.woff2", variable: "--font-yellowtail", display: "swap", weight: "400", preload: false });
 export const metadata: Metadata = {
   title: "Eni Brand Architect | EBA",
   description: "Strategic communications and brand architecture.",

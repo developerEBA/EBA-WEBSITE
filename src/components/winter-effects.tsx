@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 
-const snowflakes = Array.from({ length: 60 }, (_, index) => ({
+const snowflakes = Array.from({ length: 20 }, (_, index) => ({
   left: `${(index * 37) % 100}%`,
   animationDuration: `${12 + (index * 7) % 13}s`,
   animationDelay: `${-((index * 11) % 25)}s`,
@@ -22,12 +22,12 @@ export function WinterEffects() {
 
     let lastParticleAt = 0;
     const addPixelDust = (event: PointerEvent) => {
-      if (event.pointerType !== "mouse") return;
+      if (event.pointerType !== "mouse" || document.hidden) return;
       const now = performance.now();
-      if (now - lastParticleAt < 70) return;
+      if (now - lastParticleAt < 130) return;
       lastParticleAt = now;
 
-      for (let index = 0; index < 2; index += 1) {
+      for (let index = 0; index < 1; index += 1) {
         const particle = document.createElement("span");
         particle.className = "winter-cursor-pixel";
         particle.style.left = `${event.clientX + (Math.random() - 0.5) * 10}px`;

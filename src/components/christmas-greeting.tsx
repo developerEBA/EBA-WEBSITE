@@ -8,8 +8,8 @@ import { isChristmasGreetingActive } from "@/lib/christmas-greeting";
 import "./christmas-greeting.css";
 
 const storageKey = "eba-christmas-greeting-dismissed-2026";
-const artworkUrl = "/images/eba-christmas-card.webp";
-const flakes = Array.from({ length: 20 }, (_, i) => ({
+const artworkUrls = ["/images/eba-christmas-card.webp", "/images/eba-christmas-inside.webp"];
+const flakes = Array.from({ length: 10 }, (_, i) => ({
   left: `${(i * 37 + 4) % 100}%`,
   "--flake-size": `${3 + (i * 7) % 5}px`,
   "--flake-drift": `${(i * 13) % 50 - 25}px`,
@@ -31,14 +31,33 @@ export default function ChristmasGreeting() {
   const excluded = /^\/editorial(\/|$)/.test(pathname);
 
   useEffect(() => {
-    if (excluded || dismissed.current) return;
+    if (excluded || dismissed.current || !isChristmasGreetingActive()) return;
     try { if (sessionStorage.getItem(storageKey)) return; } catch { /* memory fallback */ }
-    const art = new window.Image();
-    art.src = artworkUrl;
-    const timer = window.setTimeout(() => {
-      if (isChristmasGreetingActive() && !dismissed.current) setVisible(true);
-    }, 3000);
-    return () => window.clearTimeout(timer);
+    let cancelled = false;
+    let delayElapsed = false;
+    let artworkReady = false;
+    const reveal = () => {
+      if (!cancelled && delayElapsed && artworkReady && isChristmasGreetingActive() && !dismissed.current) {
+        setVisible(true);
+      }
+    };
+    // Fetch after hydration at low priority, and let the actual image decode
+    // finish before showing the card. A timeout still allows the paper fallback.
+    const artwork = artworkUrls.map(url => {
+      const art = new window.Image();
+      art.fetchPriority = "low";
+      art.decoding = "async";
+      art.src = url;
+      return art.decode();
+    });
+    void Promise.allSettled(artwork).then(() => { artworkReady = true; reveal(); });
+    const timer = window.setTimeout(() => { delayElapsed = true; reveal(); }, 1800);
+    const fallback = window.setTimeout(() => { artworkReady = true; reveal(); }, 5000);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+      window.clearTimeout(fallback);
+    };
   }, [excluded]);
 
   function dismiss() {
@@ -64,24 +83,25 @@ export default function ChristmasGreeting() {
             <div className="christmas-card-paper" aria-hidden={!opened}>
               <div className="christmas-card-mobile-art" aria-hidden="true"><CardLogo /></div>
               <div className="christmas-card-message" aria-live={opened ? "polite" : "off"}>
-                <h2>Merry<br /><em>Christmas!</em></h2>
+                <h2><span>Merry</span><em>Christmas!</em></h2>
                 <span className="christmas-card-flourish" aria-hidden="true"><Heart size={18} /></span>
-                <p>May this season bring you and your loved ones joy, peace and beautiful moments.</p>
+                <p>May the magic of Christmas fill your home with love, your heart with peace, and your days with reasons to smile.</p>
+                <p className="christmas-card-wish">Here’s to beautiful memories and brighter beginnings.</p>
                 <span className="christmas-card-divider" aria-hidden="true">✦</span>
-                <p className="christmas-card-signoff">With love,<br />from all of us at<br /><strong>Eni Brand Architect.</strong></p>
+                <p className="christmas-card-signoff"><span>With love &amp; festive cheer,</span><strong>The EBA Family</strong><small>Eni Brand Architect</small></p>
               </div>
             </div>
+            <div className="christmas-card-inside" aria-hidden="true"><CardLogo /></div>
             <div className="christmas-card-flap">
               <div className="christmas-card-cover" aria-hidden={opened}>
                 <CardLogo />
                 <div className="christmas-card-invitation">
-                  <h2>A Christmas<br />surprise for you</h2>
+                  <h2>A little Christmas magic<br /><em>just for you</em></h2>
                   <button ref={openButton} className="christmas-card-open" type="button" onClick={openCard} aria-expanded={opened} disabled={opened}>Click me <Heart size={17} fill="currentColor" aria-hidden="true" /></button>
                 </div>
                 <span className="christmas-card-twinkle twinkle-one" aria-hidden="true">✦</span>
                 <span className="christmas-card-twinkle twinkle-two" aria-hidden="true">✧</span>
               </div>
-              <div className="christmas-card-inside" aria-hidden="true"><CardLogo /><span className="christmas-card-twinkle twinkle-three">✦</span></div>
             </div>
             <div className="christmas-card-snow" aria-hidden="true">{flakes.map((style, index) => <i key={index} style={style} />)}</div>
           </div>

@@ -81,8 +81,9 @@ export function HeroVideo({ src = "/videos/hero.mp4" }: { src?: string }) {
     const video = ref.current;
     if (!video) return;
     let sourceAttached = false;
+    let inView = false;
     const startPlayback = () => {
-      if (reduce || document.hidden) { video.pause(); return; }
+      if (!inView || reduce || document.hidden) { video.pause(); return; }
       if (!sourceAttached) {
         const source = video.querySelector("source[data-src]");
         if (source instanceof HTMLSourceElement) {
@@ -94,8 +95,8 @@ export function HeroVideo({ src = "/videos/hero.mp4" }: { src?: string }) {
       void video.play().catch(() => {});
     };
     const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) startPlayback();
-      else video.pause();
+      inView = entry.isIntersecting;
+      startPlayback();
     });
     observer.observe(video);
     document.addEventListener("visibilitychange", startPlayback);
