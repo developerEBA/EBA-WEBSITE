@@ -4,13 +4,11 @@ import { ArrowUpRight } from "lucide-react";
 import type { StorySummary } from "@/lib/stories";
 import { storyDate, storyTypeLabel, storyUrl } from "@/lib/story-format";
 export function StoryCard({ story, featured = false }: { story: StorySummary; featured?: boolean }) {
-  const upcoming = story.slug === "loud-urban-choir-sing-with-loud-2-0-vanguard";
   return (
-    <article className={`journal-card journal-card-${story.contentType} ${featured ? "journal-featured" : ""} ${upcoming ? "journal-upcoming-event" : ""}`}>
+    <article className={`journal-card journal-card-${story.contentType} ${featured ? "journal-featured" : ""}`}>
       <Link className="journal-image-link" href={storyUrl(story)} aria-label={`Read ${story.title}`}>
         <div className="journal-image">
           {story.image && <Image src={story.image} alt={story.imageAlt} fill sizes={story.contentType === "press-release" ? "120px" : featured ? "(max-width: 760px) 90vw, 45vw" : "(max-width: 600px) 90vw, (max-width: 1000px) 45vw, 30vw"} style={{ objectFit: story.imageFit === "contain" ? "contain" : "cover", objectPosition: story.imagePosition || "50% 35%" }} />}
-          {upcoming && <span className="journal-upcoming-badge">UPCOMING EVENT</span>}
         </div>
       </Link>
       <div className="journal-card-copy">

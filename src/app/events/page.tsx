@@ -7,33 +7,43 @@ import EventHero from "@/components/event-hero";
 import { ExperienceCollection } from "@/components/events/experience-collection";
 import { ExperienceGallery } from "@/components/events/experience-gallery";
 import { Entrance } from "@/components/shared/motion";
-import { isSingWithLoudPopupScheduled } from "@/lib/event-schedule";
 import "./events.css";
 import "./events-refresh.css";
 export const metadata: Metadata = { title: "Events & Experiences | Eni Brand Architect", description: "Explore EBA events, community gatherings and purpose-led experiences. Strategy, production and communications that bring people together." };
 export default async function EventsPage() {
   await connection();
-  const singWithLoudUpcoming = isSingWithLoudPopupScheduled();
   return <main className="events-page events-refresh" id="events-top">
     <EventHero />
     <section className="experience-intro experience-shell">
       <Entrance><span className="experience-eyebrow">A room is just the beginning.</span><h2>We bring people together.<br/><em>We make it mean something.</em></h2></Entrance>
       <Entrance delay={.1}><p>From the first invitation to the last conversation, we think about the whole experience. The idea, the people, the production and the story that carries on afterwards.</p></Entrance>
     </section>
-    {singWithLoudUpcoming && <section className="upcoming-event experience-shell" aria-labelledby="upcoming-event-title">
-      <a className="upcoming-event-poster" href="https://juniorprefect.com/luc-swl" target="_blank" rel="noopener noreferrer" aria-label="View Sing With Loud 2.0 tickets on Junior Prefect">
-        <Image src="/images/shop/loud-december-22-2026.webp" alt="Sing With Loud 2.0 live in concert, December 22, 2026" fill sizes="(max-width: 760px) 90vw, 42vw" style={{ objectFit: "contain" }} />
-      </a>
-      <div className="upcoming-event-copy">
-        <span className="upcoming-event-label">UP NEXT · LIVE MUSIC</span>
-        <h2 id="upcoming-event-title">Sing With Loud <em>2.0</em></h2>
-        <p>Loud Urban Choir returns for a festive evening of live music and familiar songs, reimagined in rich choral arrangements.</p>
-        <div className="upcoming-event-facts"><span><CalendarDays size={17}/>December 22, 2026 · 7 PM</span><span><MapPin size={17}/>The Podium, Lekki, Lagos</span></div>
-        <a className="upcoming-event-link" href="https://juniorprefect.com/luc-swl" target="_blank" rel="noopener noreferrer">Tickets &amp; event details <ArrowUpRight size={17}/></a>
-        <small>Tickets and event information provided by Junior Prefect.</small>
-      </div>
-    </section>}
-    <section className="experience-feature experience-feature-kaline experience-shell"><div className="experience-feature-photo"><Image src="/images/events/kaline-christmas-2026.webp" alt="Christmas with Kaliné featuring the AfroSymphonic Orchestra at Terra Kulture, Lagos" fill sizes="(max-width: 760px) 90vw, 55vw" style={{objectFit:"contain",padding:"20px"}}/></div><div className="experience-feature-copy"><span className="experience-eyebrow">A recent experience / December 2026</span><h2>Christmas with<br/><em>Kaliné.</em></h2><p>Kaliné joined the AfroSymphonic Orchestra for a festive live music experience at Terra Kulture in Lagos.</p><span className="experience-feature-place">Terra Kulture, Lagos · December 3, 2026</span><Link href="/events/christmas-with-kaline">Inside the experience <ArrowRight size={18}/></Link></div></section>
+    <section className="featured-event-cards experience-shell" aria-label="Featured experiences">
+      <article className="featured-event-card" aria-labelledby="sing-with-loud-title">
+        <Link href="/events/sing-with-loud-2-0" className="featured-event-poster" aria-label="Explore Sing With Loud 2.0">
+          <Image src="/images/shop/loud-december-22-2026.webp" alt="Sing With Loud 2.0 concert poster" fill sizes="(max-width: 540px) 110px, 170px" style={{ objectFit: "contain" }} />
+        </Link>
+        <div className="featured-event-copy">
+          <span className="featured-event-type">Live music</span>
+          <h2 id="sing-with-loud-title">Sing With Loud <em>2.0</em></h2>
+          <p>An evening of live music and familiar songs, reimagined in rich choral arrangements by Loud Urban Choir.</p>
+          <div className="featured-event-facts"><span><CalendarDays size={14} aria-hidden="true"/>December 22, 2026 · 7 PM</span><span><MapPin size={14} aria-hidden="true"/>The Podium, Lekki, Lagos</span></div>
+          <a className="featured-event-link" href="https://juniorprefect.com/luc-swl" target="_blank" rel="noopener noreferrer">Event details <ArrowUpRight size={16} aria-hidden="true"/></a>
+        </div>
+      </article>
+      <article className="featured-event-card" aria-labelledby="kaline-event-title">
+        <Link href="/events/christmas-with-kaline" className="featured-event-poster" aria-label="Explore Christmas with Kaliné">
+          <Image src="/images/events/kaline-christmas-2026.webp" alt="Christmas with Kaliné featuring the AfroSymphonic Orchestra at Terra Kulture, Lagos" fill sizes="(max-width: 540px) 110px, 170px" style={{ objectFit: "contain" }} />
+        </Link>
+        <div className="featured-event-copy">
+          <span className="featured-event-type">Live music</span>
+          <h2 id="kaline-event-title">Christmas with <em>Kaliné.</em></h2>
+          <p>Kaliné joined the AfroSymphonic Orchestra for a festive live music experience at Terra Kulture in Lagos.</p>
+          <div className="featured-event-facts"><span><CalendarDays size={14} aria-hidden="true"/>December 3, 2026</span><span><MapPin size={14} aria-hidden="true"/>Terra Kulture, Lagos</span></div>
+          <Link className="featured-event-link" href="/events/christmas-with-kaline">Inside the experience <ArrowRight size={16} aria-hidden="true"/></Link>
+        </div>
+      </article>
+    </section>
     <ExperienceCollection/><ExperienceGallery/>
   </main>;
 }

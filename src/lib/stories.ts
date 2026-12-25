@@ -22,5 +22,16 @@ export const storySummaries: StorySummary[] = stories.map(({ blocks: _blocks, ..
   return story;
 });
 export function storiesByType(type: JournalContentType) { return storySummaries.filter(story => story.contentType === type).toSorted((a, b) => b.date.localeCompare(a.date) || b.id - a.id); }
+// Keep the expired Sing With Loud announcement in the archive, not on the front page.
+export function journalFrontPage() {
+  const eligible = storySummaries.filter(story => story.slug !== "loud-urban-choir-sing-with-loud-2-0-vanguard");
+  const lead = eligible[0];
+  const remaining = eligible.filter(story => story.id !== lead?.id);
+  return {
+    lead,
+    releases: remaining.filter(story => story.contentType === "press-release").slice(0, 4),
+    articles: remaining.filter(story => story.contentType === "article").slice(0, 3),
+  };
+}
 export { storyDate, storyHeadingId, storyUrl } from "@/lib/story-format";
 
