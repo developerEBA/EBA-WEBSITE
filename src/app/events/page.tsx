@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { connection } from "next/server";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
+import { ArrowRight, CalendarDays, MapPin } from "lucide-react";
 import EventHero from "@/components/event-hero";
 import { ExperienceCollection } from "@/components/events/experience-collection";
 import { ExperienceGallery } from "@/components/events/experience-gallery";
@@ -26,9 +26,9 @@ export default async function EventsPage() {
         <div className="featured-event-copy">
           <span className="featured-event-type">Live music</span>
           <h2 id="sing-with-loud-title">Sing With Loud <em>2.0</em></h2>
-          <p>An evening of live music and familiar songs, reimagined in rich choral arrangements by Loud Urban Choir.</p>
+          <p>Loud Urban Choir brought familiar songs and rich choral arrangements to life in a festive evening of live music.</p>
           <div className="featured-event-facts"><span><CalendarDays size={14} aria-hidden="true"/>December 22, 2026 · 7 PM</span><span><MapPin size={14} aria-hidden="true"/>The Podium, Lekki, Lagos</span></div>
-          <a className="featured-event-link" href="https://juniorprefect.com/luc-swl" target="_blank" rel="noopener noreferrer">Event details <ArrowUpRight size={16} aria-hidden="true"/></a>
+          <Link className="featured-event-link" href="/events/sing-with-loud-2-0">Relive the experience <ArrowRight size={16} aria-hidden="true"/></Link>
         </div>
       </article>
       <article className="featured-event-card" aria-labelledby="kaline-event-title">

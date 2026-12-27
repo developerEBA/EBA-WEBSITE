@@ -37,7 +37,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "talentville-africa", title: "Talentville Africa", category: "PR", tags: ["Public Relations"],
     image: "/images/clients/talentville.png", alt: "Talentville Africa logo", imageFit: "contain",
     line: "Building anticipation for live entertainment and filling the room.",
-    description: "Public relations is at the heart of EBA’s work with Talentville Africa. For an earlier Sing With Loud performance, the story and audience build-up contributed to a sold-out ticket run and a full room. The partnership also brings Talentville entertainment projects into the public conversation through media engagement and storytelling.",
+    description: "Public relations is at the heart of EBA’s work with Talentville Africa. For an earlier Sing With Loud performance, the story and audience build-up contributed to a sold-out ticket run and a full room. The partnership also brings Talentville entertainment projects into the public conversation through media engagement and storytelling. On December 22, 2026, Sing With Loud 2.0 brought Loud Urban Choir back to the stage at The Podium, Lekki, Lagos.",
     approach: "The focus: build a clear story around the live experience. EBA’s PR and storytelling for Sing With Loud helped carry anticipation from the announcement to the room, with tickets sold out and the venue filled for the performance.",
     event: "/services/pr-and-strategic-communications", eventLabel: "Explore Our PR Expertise", source: "https://ng.linkedin.com/company/ebabrand",
   },

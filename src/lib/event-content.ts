@@ -1,3 +1,4 @@
+import { singWithLoudHeroPhotos, singWithLoudGalleryPhotos } from "@/lib/sing-with-loud-photos";
 import { redRoomPhotos } from "@/lib/red-room";
 import { playWithStephenPhotos } from "@/lib/play-with-stephen-photos";
 import { loungePhotos, ebaTeamPhoto } from "@/lib/lounge-photos";
@@ -6,33 +7,46 @@ export const eventHeroPhotos = [
   { ...redRoomPhotos[0], position: "center 42%" },
   playWithStephenPhotos[7],
   { src: "/images/events/in-the-room.webp", alt: "Guests taking part in a communiTEEbyeba group conversation", position: "center 40%", caption: "communiTEEbyeba. In conversation." },
+  ...singWithLoudHeroPhotos,
   ...redRoomPhotos.slice(1).map(photo => ({ ...photo, position: photo.position || "center 38%" })),
 ];
 
 // Mix events, portraits, action and room details rather than grouping by source.
 export const eventGalleryPhotos = [
+  singWithLoudGalleryPhotos[0],
   loungePhotos[0],
   playWithStephenPhotos[0],
+  singWithLoudGalleryPhotos[1],
   redRoomPhotos[0],
   ebaTeamPhoto,
+  singWithLoudGalleryPhotos[2],
   playWithStephenPhotos[7],
   loungePhotos[2],
+  singWithLoudGalleryPhotos[3],
   redRoomPhotos[2],
   playWithStephenPhotos[4],
+  singWithLoudGalleryPhotos[4],
   loungePhotos[1],
   eventHeroPhotos[2],
+  singWithLoudGalleryPhotos[5],
   redRoomPhotos[3],
   playWithStephenPhotos[1],
+  singWithLoudGalleryPhotos[6],
   redRoomPhotos[1],
   loungePhotos[4],
+  singWithLoudGalleryPhotos[7],
   playWithStephenPhotos[6],
   redRoomPhotos[5],
+  singWithLoudGalleryPhotos[8],
   playWithStephenPhotos[2],
   loungePhotos[3],
+  singWithLoudGalleryPhotos[9],
   redRoomPhotos[6],
   playWithStephenPhotos[3],
+  singWithLoudGalleryPhotos[10],
   redRoomPhotos[4],
   playWithStephenPhotos[5],
+  singWithLoudGalleryPhotos[11],
 ];
 
 export type EventStory = {
@@ -75,11 +89,10 @@ export const eventStories: EventStory[] = [
     category: "Live Music / Culture",
     location: "The Podium, Lekki, Lagos",
     date: "December 22, 2026 · 7 PM",
-    image: "/images/shop/loud-december-22-2026.jpg",
-    externalUrl: "https://juniorprefect.com/luc-swl",
-    upcoming: true,
+    image: "/images/shop/loud-december-22-2026.webp",
+    upcoming: false,
     poster: "culture",
-    summary: "Loud Urban Choir returns for a festive evening of familiar songs and rich choral arrangements. Sing With Loud 2.0 takes place at The Podium, Lekki, Lagos.",
+    summary: "Loud Urban Choir returned to The Podium, Lekki, Lagos, on December 22, 2026 for a festive evening of familiar songs, rich choral arrangements and shared moments with the audience.",
   },
   {
     "id": "community-return",

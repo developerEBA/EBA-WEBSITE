@@ -7,6 +7,7 @@ import { FalzEventPage } from "@/components/events/falz-event-page";
 import { SipSharePage } from "@/components/events/sip-share-page";
 import { AchimotaEventPage } from "@/components/events/achimota-event-page";
 import { CommunityEventPage } from "@/components/events/community-event-page";
+import { SingWithLoudRecap } from "@/components/events/sing-with-loud-recap";
 import { OmodaadaaPage } from "@/components/events/omodaadaa-page";
 import Image from "next/image";
 import Link from "next/link";
@@ -45,11 +46,12 @@ export default async function EventDetailPage({ params }: Props) {
     <section className="event-detail-intro"><div className="event-container">
       <Link href="/events/all#event-stories" className="event-back"><ArrowLeft size={16}/> All Events</Link>
       <div className="event-detail-grid">
-        <Entrance direction="left"><SectionHeading eyebrow={event.category} as="h1">{event.title}</SectionHeading><div className="event-detail-facts"><span><MapPin size={19}/>{event.location}</span><span><CalendarDays size={19}/>{event.date}</span></div><p>{event.summary}</p><ActionLink href={`mailto:admin@enibrand.com?subject=${encodeURIComponent(`Enquiry: ${event.title}`)}`} variant="yellow">Enquire About This Event</ActionLink></Entrance>
+        <Entrance direction="left"><SectionHeading eyebrow={event.category} as="h1">{event.title}</SectionHeading><div className="event-detail-facts"><span><MapPin size={19}/>{event.location}</span><span><CalendarDays size={19}/>{event.date}</span></div><p>{event.summary}</p><ActionLink href={slug === "sing-with-loud-2-0" ? "#concert-gallery" : `mailto:admin@enibrand.com?subject=${encodeURIComponent(`Enquiry: ${event.title}`)}`} variant="yellow">{slug === "sing-with-loud-2-0" ? "View Concert Photos" : "Enquire About This Event"}</ActionLink></Entrance>
         <Entrance direction="right" delay={.12}><div className="event-full-poster">{event.image && <Image src={event.image} alt={`Official artwork for ${event.title}`} width={1080} height={1350} sizes="(max-width: 700px) 100vw, 45vw" preload style={{ width: "100%", height: "auto" }}/>}</div></Entrance>
       </div>
     </div></section>
     <section className="event-detail-story"><div className="event-container"><Entrance><SectionHeading eyebrow="THE EXPERIENCE">People. Purpose.<br/>A reason to connect.</SectionHeading></Entrance><Entrance direction="right"><p>{event.summary}</p><p>For the event recap, attendance enquiries or information about collaborating on a similar experience, get in touch with EBA.</p><a href="mailto:admin@enibrand.com" className="event-text-link">Talk to the EBA team <ArrowUpRight size={16}/></a></Entrance></div></section>
+    {slug === "sing-with-loud-2-0" && <SingWithLoudRecap />}
     <section className="event-related"><div className="event-container"><Entrance><SectionHeading eyebrow="KEEP EXPLORING">More shared experiences.</SectionHeading></Entrance><div className="event-related-grid">{related.map(item => <EventCard key={item.id} event={item} variant="related"/>)}</div></div></section>
     <PageNewsletter/>
   </main>;
