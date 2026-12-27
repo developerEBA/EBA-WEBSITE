@@ -3,6 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
+  async redirects() {
+    return [
+      { source: "/case-studies/sing-with-loud", destination: "/case-studies/talentville-africa", permanent: true },
+    ];
+  },
   // Editorial records and local credentials are runtime-only private data.
   outputFileTracingExcludes: {
     "/*": ["./.eba-private/**/*", "./.env*"],

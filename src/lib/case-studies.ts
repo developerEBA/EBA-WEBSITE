@@ -26,14 +26,6 @@ export const caseStudies: CaseStudy[] = [
     event: "/events/christmas-with-kaline", eventLabel: "Explore the Kaliné Experience", source: "https://kaline.cirquu.com/",
   },
   {
-    slug: "sing-with-loud", title: "Sing With Loud", category: "EVENT", tags: ["Event"],
-    image: "/images/stories/loud-choir-making.webp", alt: "Loud Urban Choir performing live on stage",
-    line: "Sold-out tickets. A full room. One shared voice.",
-    description: "A previous Sing With Loud performance brought Loud Urban Choir’s distinctive arrangements to a live audience. Tickets sold out, and the room filled for the performance.",
-    approach: "The focus: carry the choir’s identity into the live experience. The sold-out show and full room brought the music and audience together in a shared event moment.",
-    event: "/events/sing-with-loud-2-0", eventLabel: "Explore Sing With Loud", source: "https://juniorprefect.com/luc-swl",
-  },
-  {
     slug: "talentville-africa", title: "Talentville Africa", category: "PR", tags: ["Public Relations"],
     image: "/images/clients/talentville.png", alt: "Talentville Africa logo", imageFit: "contain",
     line: "Building anticipation for live entertainment and filling the room.",
