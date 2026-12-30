@@ -109,8 +109,8 @@ export default function NewYearHeroGate() {
     };
   }, [visible]);
 
-  // Anchor precisely to the original hero's title, not to the top of the screen.
-  // The navbar is never enclosed, covered or made inert by the greeting.
+  // Center the compact greeting in the available hero area below the navbar.
+  // Match Talentville's dimensions without altering the hero or navbar.
   useLayoutEffect(() => {
     if (!visible || !gate.current) return;
     const node = gate.current;
@@ -119,24 +119,29 @@ export default function NewYearHeroGate() {
     if (!hero || !title) return;
     const measure = () => {
       const outer = hero.getBoundingClientRect();
-      const inner = title.getBoundingClientRect();
       const header = document.querySelector(".site-header")?.getBoundingClientRect();
-      const left = Math.max(12, inner.left - outer.left);
-      const top = Math.max(0, inner.top - outer.top, header && outer.top >= -10 ? header.bottom - outer.top + 12 : 0);
-      node.style.setProperty("--gate-left", left + "px");
-      node.style.setProperty("--gate-top", top + "px");
-      node.style.setProperty("--gate-bottom", Math.min(18, Math.max(8, outer.height - top - 240)) + "px");
+      const width = Math.min(720, Math.max(0, outer.width - 32));
+      const topBound = Math.max(12, header ? header.bottom - outer.top + 12 : 12);
+      const bottomBound = Math.min(outer.height - 16, window.innerHeight - outer.top - 16);
+      const available = Math.max(0, bottomBound - topBound);
+      const height = Math.min(window.innerWidth <= 640 ? 450 : 466, Math.max(0, window.innerHeight - 144), available);
+      const centerTop = topBound + (available - height) / 2;
+      node.style.setProperty("--gate-left", (outer.width - width) / 2 + "px");
+      node.style.setProperty("--gate-top", centerTop + "px");
+      node.style.setProperty("--gate-width", width + "px");
+      node.style.setProperty("--gate-height", height + "px");
     };
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(hero);
     observer.observe(title);
     window.addEventListener("resize", measure);
-    // Block only the hero content covered by the gate. Other sections, navbar and
-    // page scrolling remain available, and the original DOM resumes on close.
+    // Keep the original hero copy visible behind the compact greeting.
+    // While it is open, prevent focus or accidental clicks on covered controls.
+    // The navbar and other sections remain usable.
     const covered = Array.from(hero.querySelectorAll<HTMLElement>(".hero-content, .hero-signature, .video-control"));
-    const previous = covered.map(element => ({ element, inert: element.inert, visibility: element.style.visibility }));
-    covered.forEach(element => { element.inert = true; element.style.visibility = "hidden"; });
+    const previous = covered.map(element => ({ element, inert: element.inert }));
+    covered.forEach(element => { element.inert = true; });
     const video = hero.querySelector<HTMLVideoElement>("video.hero-video");
     const resumeVideo = Boolean(video && !video.paused);
     const keepVideoPaused = () => video?.pause();
@@ -145,7 +150,7 @@ export default function NewYearHeroGate() {
     return () => {
       observer.disconnect();
       window.removeEventListener("resize", measure);
-      previous.forEach(({ element, inert, visibility }) => { element.inert = inert; element.style.visibility = visibility; });
+      previous.forEach(({ element, inert }) => { element.inert = inert; });
       video?.removeEventListener("play", keepVideoPaused);
       const bounds = hero.getBoundingClientRect();
       if (resumeVideo && video && !document.hidden && bounds.bottom > 0 && bounds.top < window.innerHeight) {

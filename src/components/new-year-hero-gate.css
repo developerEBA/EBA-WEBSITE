@@ -3,7 +3,9 @@
   position: absolute;
   isolation: isolate;
   z-index: 8;
-  inset: var(--gate-top, 145px) var(--gate-left, 5%) var(--gate-bottom, 14px);
+  inset: var(--gate-top, 145px) auto auto var(--gate-left, 16px);
+  width: var(--gate-width, min(720px, calc(100% - 32px)));
+  height: var(--gate-height, min(466px, calc(100svh - 144px)));
   overflow: hidden;
   border: 1px solid #b89d5d;
   border-radius: 22px 22px 15px 15px;
