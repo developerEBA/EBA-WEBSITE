@@ -6,7 +6,7 @@ import originalArticles from "@/lib/stories/original-articles.json";
 import { contentTypeFromCategory, type JournalContentType } from "@/lib/story-format";
 export type StorySegment = { type: string; text: string; href?: string };
 export type StoryBlock = { type: string; segments: StorySegment[] };
-export type StoryBase = { id: number; slug: string; title: string; date: string; category: string; excerpt: string; image: string | null; imageAlt: string; imageFit?: string; imagePosition?: string; readingMinutes: number; sourceUrl: string; publication?: string; publicationUrl?: string; client?: string; country?: string; ebaRole?: string; originalAuthor?: string | null; mediaCoverage?: boolean; blocks: StoryBlock[] };
+export type StoryBase = { id: number; slug: string; title: string; seoTitle?: string; date: string; category: string; excerpt: string; image: string | null; imageAlt: string; imageFit?: string; imagePosition?: string; readingMinutes: number; sourceUrl: string; publication?: string; publicationUrl?: string; client?: string; country?: string; ebaRole?: string; originalAuthor?: string | null; mediaCoverage?: boolean; blocks: StoryBlock[] };
 export type ArticleStory = StoryBase & { contentType: "article"; author?: string };
 export type PressReleaseStory = StoryBase & { contentType: "press-release"; organisation?: string; mediaContact?: string };
 export type Story = ArticleStory | PressReleaseStory;

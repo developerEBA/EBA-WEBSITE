@@ -7,5 +7,5 @@ import "../../stories.css";
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 export function generateStaticParams() { return stories.map(({ slug }) => ({ slug })); }
-export async function generateMetadata({ params }: Props) { const { slug } = await params; const story = stories.find(story => story.slug === slug); return { title: `${story?.title || "Article not found"} | EBA Articles & Insights`, description: story?.excerpt, alternates: story ? { canonical: `https://enibrand.com${storyUrl(story)}` } : undefined }; }
+export async function generateMetadata({ params }: Props) { const { slug } = await params; const story = stories.find(story => story.slug === slug); return { title: `${story?.seoTitle || story?.title || "Article not found"} | EBA Articles & Insights`, description: story?.excerpt, alternates: story ? { canonical: `https://enibrand.com${storyUrl(story)}` } : undefined }; }
 export default async function ArticlePage({ params }: Props) { const { slug } = await params; const story = stories.find(story => story.slug === slug); if (!story) notFound(); if (story.contentType !== "article") permanentRedirect(storyUrl(story)); return <JournalEntry story={story} />; }
