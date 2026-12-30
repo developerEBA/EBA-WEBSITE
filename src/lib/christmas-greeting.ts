@@ -1,7 +1,7 @@
-// Christmas (December 25–31, 2026) in Lagos (WAT, UTC+1). New Year takes over at midnight. Keep the greeting separate from
+// Christmas and New Year (December 25, 2026–January 1, 2027) in Lagos (WAT, UTC+1). Keep the greeting separate from
 // the website's general festive decorations so it can expire independently.
 export const christmasGreetingStartsAt = Date.UTC(2026, 11, 24, 23);
-export const christmasGreetingEndsAt = Date.UTC(2026, 11, 31, 23);
+export const christmasGreetingEndsAt = Date.UTC(2027, 0, 1, 23);
 
 export function isChristmasGreetingActive(now = Date.now()) {
   return now >= christmasGreetingStartsAt && now < christmasGreetingEndsAt;
