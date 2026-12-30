@@ -1,8 +1,8 @@
 // All bounds are absolute Lagos time (UTC+1); no server or visitor timezone assumptions.
 // The existing holiday greeting ends at this same midnight, then the New Year
-// experience runs through January 1. Outside the window the homepage is untouched.
+// experience runs through January 10. Outside the window the homepage is untouched.
 export const newYearGreetingStartsAt = Date.UTC(2026, 11, 31, 23);
-export const newYearGreetingEndsAt = Date.UTC(2027, 0, 1, 23);
+export const newYearGreetingEndsAt = Date.UTC(2027, 0, 10, 23);
 export const newYearGreetingMaxAppearances = 4;
 export const newYearGreetingInitialDelay = 1800;
 export const newYearGreetingRepeatDelays = [45_000, 120_000, 300_000] as const;

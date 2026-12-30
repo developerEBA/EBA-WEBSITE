@@ -9,12 +9,13 @@ import {
 import { christmasGreetingEndsAt, christmasGreetingSessionKey } from "../src/lib/christmas-greeting.ts";
 import { greetingSeason, nextGreetingChange } from "../src/lib/seasonal-greetings.ts";
 
-test("Christmas hands over seamlessly at midnight January 1 in Lagos; New Year ends January 2", () => {
+test("Christmas hands over seamlessly at midnight January 1 in Lagos; New Year ends January 11", () => {
   assert.equal(start, Date.parse("2027-01-01T00:00:00+01:00"));
-  assert.equal(end, Date.parse("2027-01-02T00:00:00+01:00"));
+  assert.equal(end, Date.parse("2027-01-11T00:00:00+01:00"));
   assert.equal(christmasGreetingEndsAt, start);
   assert.equal(greetingSeason(start - 1), "christmas");
   assert.equal(greetingSeason(start), "new-year");
+  assert.equal(greetingSeason(Date.parse("2027-01-10T12:00:00+01:00")), "new-year");
   assert.equal(greetingSeason(end - 1), "new-year");
   assert.equal(greetingSeason(end), "none");
   assert.equal(nextGreetingChange(start - 1), start);
