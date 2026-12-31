@@ -1,17 +1,14 @@
-import { isChristmasGreetingActive, nextChristmasGreetingChange } from "@/lib/christmas-greeting";
 import { isNewYearGreetingActive, nextNewYearGreetingChange } from "@/lib/new-year-greeting";
 
-export type GreetingSeason = "christmas" | "new-year" | "none";
+export type GreetingSeason = "new-year" | "none";
 
 export function greetingSeason(now = Date.now()): GreetingSeason {
   if (isNewYearGreetingActive(now)) return "new-year";
-  if (isChristmasGreetingActive(now)) return "christmas";
   return "none";
 }
 
 export function nextGreetingChange(now = Date.now()) {
-  const upcoming = [nextChristmasGreetingChange(now), nextNewYearGreetingChange(now)].filter((time): time is number => time !== null && time > now);
-  return upcoming.length ? Math.min(...upcoming) : null;
+  return nextNewYearGreetingChange(now);
 }
 
 /** Wake both the homepage gate and optional site extras at midnight, including an already open tab. */

@@ -6,7 +6,6 @@ import { greetingSeason, subscribeToGreetingSeason, serverGreetingSeason } from 
 
 const MerchPopup = dynamic(() => import("@/components/shop/merch-popup"), { ssr: false });
 const LoudAnnouncementPopup = dynamic(() => import("@/components/shop/loud-announcement-popup"), { ssr: false });
-const ChristmasGreeting = dynamic(() => import("@/components/christmas-greeting"), { ssr: false });
 const WinterEffects = dynamic(
   () => import("@/components/winter-effects").then((module) => module.WinterEffects),
   { ssr: false },
@@ -16,7 +15,7 @@ const WinterEffects = dynamic(
 export function SiteExtras() {
   const season = useSyncExternalStore(subscribeToGreetingSeason, greetingSeason, serverGreetingSeason);
   return <>
-    {season === "christmas" ? <ChristmasGreeting /> : season === "none" ? <><MerchPopup /><LoudAnnouncementPopup /></> : null}
+    {season === "none" && <><MerchPopup /><LoudAnnouncementPopup /></>}
     {season !== "new-year" && <WinterEffects />}
   </>;
 }

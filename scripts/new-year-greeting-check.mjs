@@ -6,14 +6,12 @@ import {
   isNewYearGreetingActive, nextNewYearGreetingChange, readNewYearGreetingSession,
   canShowNewYearGreeting, recordNewYearGreetingAppearance, deferNewYearGreeting,
 } from "../src/lib/new-year-greeting.ts";
-import { christmasGreetingEndsAt, christmasGreetingSessionKey } from "../src/lib/christmas-greeting.ts";
 import { greetingSeason, nextGreetingChange } from "../src/lib/seasonal-greetings.ts";
 
-test("Christmas hands over seamlessly at midnight January 1 in Lagos; New Year ends January 11", () => {
+test("New Year opens midnight January 1 in Lagos and ends January 11; Christmas stays retired", () => {
   assert.equal(start, Date.parse("2027-01-01T00:00:00+01:00"));
   assert.equal(end, Date.parse("2027-01-11T00:00:00+01:00"));
-  assert.equal(christmasGreetingEndsAt, start);
-  assert.equal(greetingSeason(start - 1), "christmas");
+  assert.equal(greetingSeason(start - 1), "none");
   assert.equal(greetingSeason(start), "new-year");
   assert.equal(greetingSeason(Date.parse("2027-01-10T12:00:00+01:00")), "new-year");
   assert.equal(greetingSeason(end - 1), "new-year");
@@ -24,7 +22,7 @@ test("Christmas hands over seamlessly at midnight January 1 in Lagos; New Year e
   assert.equal(nextGreetingChange(end), null);
   assert.equal(isNewYearGreetingActive(start - 1), false);
   assert.equal(isNewYearGreetingActive(end), false);
-  assert.notEqual(newYearGreetingSessionKey, christmasGreetingSessionKey);
+  assert.equal(newYearGreetingSessionKey, "eba-new-year-gate-2027-v1");
 });
 
 test("four appearances with same 1.8s, 45s, 2min, 5min cadence and refresh-safe limit", () => {
