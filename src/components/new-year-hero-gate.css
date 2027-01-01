@@ -4,8 +4,8 @@
   isolation: isolate;
   z-index: 8;
   inset: var(--gate-top, 145px) auto auto var(--gate-left, 16px);
-  width: var(--gate-width, min(720px, calc(100% - 32px)));
-  height: var(--gate-height, min(466px, calc(100svh - 144px)));
+  width: var(--gate-width, min(680px, calc(100% - 32px)));
+  height: var(--gate-height, min(430px, calc(100svh - 144px)));
   overflow: hidden;
   border: 1px solid #b89d5d;
   border-radius: 22px 22px 15px 15px;
@@ -35,7 +35,7 @@
   align-items: center;
   flex-direction: column;
   gap: clamp(8px, 1.6vh, 18px);
-  width: min(86%, 870px);
+  width: min(82%, 540px);
   max-width: 100%;
   text-align: center;
 }
@@ -48,7 +48,7 @@
 }
 .new-year-gate-wish {
   font-family: var(--font-yellowtail), cursive;
-  font-size: clamp(27px, 4.1vw, 59px);
+  font-size: clamp(27px, 4.1vw, 50px);
   color: #fff8e1;
   text-shadow: 0 2px 12px #041d17;
 }
@@ -284,7 +284,7 @@
   .new-year-gate-signoff { font-size: 10px; letter-spacing: .075em; }
 }
 @media (max-height: 680px) and (min-width: 761px) {
-  .new-year-gate-copy { width: min(76%, 700px); gap: 7px; }
+  .new-year-gate-copy { width: min(76%, 540px); gap: 7px; }
   .new-year-gate-wish { font-size: 37px; }
   .new-year-gate-message { gap: 6px; }
   .new-year-gate-message p { font-size: 15px; }
@@ -296,3 +296,32 @@
   .new-year-gate.is-open .new-year-kinetic-title,
   .new-year-gate.is-open .new-year-gate-message { opacity: 1; transform: none; }
 }
+
+/* New Year pendants: warm, sculptural gold, not snow or falling particles. */
+.new-year-hanging-stars { position:absolute; inset:0; pointer-events:none; z-index:1; overflow:hidden; }
+.new-year-hanging-star {
+  --star-size:26px; --string-length:38px; --star-angle:3deg; --star-delay:-.6s;
+  position:absolute; top:0; display:flex; align-items:center; flex-direction:column;
+  width:var(--star-size); color:#e3bc67; transform-origin:50% 0;
+  animation:new-year-pendant-sway 4.8s var(--star-delay) ease-in-out 4 alternate;
+}
+.new-year-hanging-star::before { content:""; height:var(--string-length); width:1px; background:linear-gradient(#b8883c80,#f4dda3); }
+.new-year-hanging-star svg { display:block; width:var(--star-size); height:var(--star-size); filter:drop-shadow(0 2px 5px #f9cd6855); }
+.new-year-hanging-star:nth-child(1) { left:4%; --star-size:30px; --string-length:52px; --star-angle:4deg; }
+.new-year-hanging-star:nth-child(2) { left:11%; --star-size:17px; --string-length:25px; --star-delay:-1.4s; }
+.new-year-hanging-star:nth-child(3) { left:17%; --star-size:12px; --string-length:13px; --star-angle:-3deg; }
+.new-year-hanging-star:nth-child(4) { right:17%; --star-size:12px; --string-length:13px; --star-delay:-2s; }
+.new-year-hanging-star:nth-child(5) { right:11%; --star-size:17px; --string-length:25px; --star-angle:-4deg; }
+.new-year-hanging-star:nth-child(6) { right:4%; --star-size:30px; --string-length:52px; --star-delay:-1.8s; }
+.new-year-gate-copy { z-index:2; }
+.new-year-gate-doors { z-index:2; }
+.new-year-gate-open { z-index:3; }
+.new-year-gate.is-open .new-year-gate-doors { visibility:hidden; transition:visibility 0s .78s; }
+@keyframes new-year-pendant-sway { from { transform:rotate(calc(-1 * var(--star-angle))); } to { transform:rotate(var(--star-angle)); } }
+@media (max-width:760px) {
+  .new-year-hanging-star:nth-child(1), .new-year-hanging-star:nth-child(6) { --star-size:19px; --string-length:31px; }
+  .new-year-hanging-star:nth-child(2), .new-year-hanging-star:nth-child(5) { --star-size:13px; --string-length:14px; }
+  .new-year-hanging-star:nth-child(3), .new-year-hanging-star:nth-child(4) { display:none; }
+}
+@media (max-height:480px) { .new-year-hanging-star { --string-length:10px !important; } }
+@media (prefers-reduced-motion:reduce) { .new-year-hanging-star { animation:none !important; } }

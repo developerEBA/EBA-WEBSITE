@@ -19,6 +19,13 @@ const tiles = Array.from({ length: tileColumns * tileRows }, (_, index) => ({
   row: Math.floor(index / tileColumns),
 }));
 
+/** Gold pendants are decorative only and do not intercept pointer or keyboard input. */
+function HangingStars() {
+  return <div className="new-year-hanging-stars" aria-hidden="true">
+    {Array.from({ length: 6 }, (_, index) => <span className="new-year-hanging-star" key={index}><svg viewBox="0 0 40 40" focusable="false"><path d="M20 1 24.5 14.5 39 20 24.5 25.5 20 39 15.5 25.5 1 20 15.5 14.5Z" fill="currentColor"/><path d="M20 8v24M8 20h24" stroke="#fff8d6" strokeWidth=".7" opacity=".7"/></svg></span>)}
+  </div>;
+}
+
 function KineticWall({ fallback }: { fallback: boolean }) {
   return <div className={"new-year-kinetic-wall" + (fallback ? " is-fallback" : "")} aria-hidden="true">
     {fallback && <span className="new-year-kinetic-fallback">2027</span>}
@@ -120,11 +127,12 @@ export default function NewYearHeroGate() {
     const measure = () => {
       const outer = hero.getBoundingClientRect();
       const header = document.querySelector(".site-header")?.getBoundingClientRect();
-      const width = Math.min(720, Math.max(0, outer.width - 32));
+      const compactDesktop = window.innerWidth > 760;
+      const width = Math.min(compactDesktop ? 680 : 720, Math.max(0, outer.width - 32));
       const topBound = Math.max(12, header ? header.bottom - outer.top + 12 : 12);
       const bottomBound = Math.min(outer.height - 16, window.innerHeight - outer.top - 16);
       const available = Math.max(0, bottomBound - topBound);
-      const height = Math.min(window.innerWidth <= 640 ? 450 : 466, Math.max(0, window.innerHeight - 144), available);
+      const height = Math.min(compactDesktop ? 430 : 450, Math.max(0, window.innerHeight - 144), available);
       const centerTop = topBound + (available - height) / 2;
       node.style.setProperty("--gate-left", (outer.width - width) / 2 + "px");
       node.style.setProperty("--gate-top", centerTop + "px");
@@ -199,6 +207,7 @@ export default function NewYearHeroGate() {
     {visible && <section ref={gate} className={"new-year-gate" + (opened ? " is-open" : "")} aria-label="EBA New Year greeting" data-new-year-gate data-stage={opened ? "greeting" : "closed"}>
       <div className="new-year-gate-reveal" aria-hidden={!opened} inert={!opened}>
         <div className="new-year-gate-scrim" />
+        <HangingStars />
         <div className="new-year-gate-copy">
           <h2 ref={greeting} tabIndex={-1} className="new-year-kinetic-title"><span className="new-year-gate-wish">Happy New Year<span className="sr-only"> 2027</span></span></h2>
           <KineticWall fallback={yearFallback} />
@@ -213,10 +222,11 @@ export default function NewYearHeroGate() {
         <div className="new-year-gate-door new-year-gate-door-left" />
         <div className="new-year-gate-door new-year-gate-door-right" />
         <div className="new-year-gate-glow" />
+        <HangingStars />
       </div>
       {!opened && <button type="button" className="new-year-gate-open" onClick={() => setOpened(true)} aria-label="Open the door to 2027">
         <span className="new-year-gate-seal" aria-hidden="true">eba<span>.</span></span>
-        <span className="new-year-gate-invitation">A new chapter awaits</span>
+        <span className="new-year-gate-invitation">Welcome to 2027</span>
         <span className="new-year-gate-action">Open the gate <ArrowRight size={18} aria-hidden="true" /></span>
       </button>}
       <button type="button" aria-label="Close New Year greeting" className="new-year-gate-close" onClick={dismiss}><X size={21} strokeWidth={1.8} aria-hidden="true" /></button>
